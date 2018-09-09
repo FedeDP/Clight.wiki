@@ -38,3 +38,9 @@ Location received will be then cached when clight exit. This way, if no internet
 ### Cppcheck is run with:
 
     $  cppcheck --enable=style --enable=performance --enable=unusedFunction
+
+
+## Will it eat my battery?
+No, it won't. Clight aims to be very power friendly. In fact, thanks to blocking I/O, it uses CPU only when needed.  
+Moreover, being very lightweight on resources helps too. Indeed, it will probably help you saving some battery, by setting correct screen backlight for current ambient brightness (thus avoiding wasting battery on max backlight level).  
+Finally, remember that webcam is not always on; it is used only when needed with timeouts between clusters of captures thoroughly thought and configurable (with longer timeouts while on battery).
