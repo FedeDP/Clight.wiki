@@ -9,3 +9,4 @@ This means that these features are all enabled with default values:
 * DIMMER: to dim screen after a certain idle time (**X only**)
 * DPMS: to switch off screen after a certain idle time (**X only**)
 
+**All these features can be turned off through cmdline and config file options.**
