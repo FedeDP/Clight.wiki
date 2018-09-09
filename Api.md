@@ -11,7 +11,7 @@ Clight offers a very simple and clean Bus API; this should make quite simple to 
 
 * "Calibrate" will trigger a new webcam capture
 * "Inhibit" will inhibit DIMMER module. Useful where "org.freedesktop.PowerManagement.Inhibit" API is not supported.
-* "SetBacklightCurve" will change currently used backlight curve to match ambient brightness to screen backlight. AC state -> 0 = On AC, 1 = On Battery
+* "SetBacklightCurve" will change currently used backlight curve to match ambient brightness to screen backlight. AC states -> 0 = On AC, 1 = On Battery
 * "SetGamma" will change gamma temperature for desired daytime. -> Daytime -> 0 = Day, 1 = Night (ie: post-sunset)
 
 ## Bus Properties
