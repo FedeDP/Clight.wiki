@@ -28,6 +28,7 @@ Location received will be then cached when clight exit. This way, if no internet
 * Supports both internal laptop monitor and external monitors (thus desktop PCs too), thanks to [ddcutil](https://github.com/rockowitz/ddcutil).
 * Autodisable brightness module on PCs without webcam
 * Check clightd version on clight startup
+* Smooth gamma/dimmer/backlight transitions
 * Nice dbus interface
 
 ### Valgrind is run with:
