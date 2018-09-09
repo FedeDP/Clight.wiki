@@ -11,7 +11,7 @@ Finally, it can dim your screen after a timeout.
 * a quick single capture mode (ie: do captures, change screen brightness and leave) is provided through a desktop file.
 * GAMMA support: it will compute sunset and sunrise and will automatically change screen temperature (just like redshift does) -> **X only**
 * DIMMER support: it will dim your screen after specified timeout of user inactivity (ie: no mouse/keyboard) -> **X only**
-* DPMS support: it will set desired dpms timeouts for AC/batt states.
+* DPMS support: it will set desired dpms timeouts for AC/batt states. --> **X only**
 * Both DPMS and DIMMER can be disabled while on AC, just setting dimmer timeout/any dpms timeout for given AC state <= 0.
 * geoclue2 support: when launched without [--lat|--lon] parameters, if geoclue2 is available, it will use it to get user location updates. Otherwise gamma support will be disabled.
 Location received will be then cached when clight exit. This way, if no internet connection is present (thus geoclue2 cannot give us any location) at restart, clight will load latest available location from cache file. If no cached location is present, gamma will be disabled.
