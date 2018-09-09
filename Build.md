@@ -26,6 +26,9 @@ And, eventually, to install it:
     # make install
 
 That's it.
+To Uninstall:
+
+    # make uninstall
 
 ## How to run it
 Clight is a 0-conf software; therefore, you only have to enable the clight service:
