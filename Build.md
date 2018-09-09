@@ -1,21 +1,21 @@
-# Dependencies
+## Dependencies
 
-## Build deps
+### Build deps
 * libsystemd >= 221 (systemd/sd-bus.h)
 * libpopt (popt.h)
 * gsl (gsl/gsl_multifit.h, gsl/gsl_statistics_double.h)
 * libconfig (libconfig.h)
 * gcc or clang
 
-## Runtime deps:
+### Runtime deps:
 * shared objects from build libraries
 * [clightd](https://github.com/FedeDP/Clightd) >= 2.0
 
-## Optional runtime deps:
+### Optional runtime deps:
 * Geoclue2 to automatically retrieve user location (no geoclue and no user position specified will disable GAMMA support)
 * Upower to honor timeouts between captures, to use different ambient brightness -> screen backlight matching coefficients, to change dimmer timeout and to change dpms timeouts depending on ac state.
 
-# Ho to build
+## Ho to build
 
 To build clight, after installing proper dependencies, you just need to issue a:
 
