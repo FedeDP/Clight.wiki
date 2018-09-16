@@ -15,7 +15,7 @@
 * Geoclue2 to automatically retrieve user location (no geoclue and no user position specified will disable GAMMA support)
 * Upower to honor timeouts between captures, to use different ambient brightness -> screen backlight matching coefficients, to change dimmer timeout and to change dpms timeouts depending on ac state.
 
-## Ho to build
+## How to build
 
 To build clight, after installing proper dependencies, you just need to issue a:
 
