@@ -31,8 +31,10 @@ To Uninstall:
     # make uninstall
 
 ## How to run it
-Clight is a 0-conf software; therefore, you only have to enable the clight service:
+Clight is a 0-conf software; therefore, you only have to enable its systemd timer:
 
-    $ systemctl --user enable clight.service
+    $ systemctl --user enable clight.timer
 
+Note that timer is needed to let clight starts in a fully defined environment (eg: with no timer clight starts in a non-X environment because it is started before reaching Xorg session).  
+It will delay clight startup for 5s.  
 Finally, a desktop file to take a fast screen backlight recalibration, useful to be binded to a keyboard shortcut, is installed too, and it will show up in your applications menu.  
