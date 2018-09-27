@@ -1,7 +1,8 @@
 ## Dependencies
 
 ### Build deps
-* libsystemd >= 221 (systemd/sd-bus.h)
+* libsystemd >= 221 (systemd/sd-bus.h) or elogind (elogind/sd-bus.h)
+* libudev or libeudev
 * libpopt (popt.h)
 * gsl (gsl/gsl_multifit.h, gsl/gsl_statistics_double.h)
 * libconfig (libconfig.h)
