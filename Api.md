@@ -1,27 +1,88 @@
-Clight offers a very simple and clean Bus API; this should make quite simple to build an applet for it.  
+Clight offers a very nice and clean Bus API; this should make quite simple to build an applet for it.  
 
-## Bus Methods
+It has three main object paths: 
+* `/org/clight/clight`
+* `/org/clight/clight/Conf`
+* `/org/clight/clight/Conf/Timeouts`
+
+## /org/clight/clight
+
+### Bus Methods
 
 | Method | IN | IN values | OUT | OUT values |
 |-|:-:|-|:-:|-|
 | Calibrate | | | | |
 | Inhibit | b | <ul><li>Whether to inhibit dimmer module(true) or not(false)</li></ul> | | |
-| SetBacklightCurve | uad | <ul><li>Target AC state</li><li>Array of 11 values to be used to match backlight from 0.0 to 1.0</li></ul> | | |
-| SetGamma | ui | <ul><li>Target time of day</li><li>New gamma value</li></ul> | | |
 
-* "Calibrate" will trigger a new webcam capture
-* "Inhibit" will inhibit DIMMER module. Useful where "org.freedesktop.PowerManagement.Inhibit" API is not supported.
-* "SetBacklightCurve" will change currently used backlight curve to match ambient brightness to screen backlight. AC states -> 0 = On AC, 1 = On Battery
-* "SetGamma" will change gamma temperature for desired daytime. -> Daytime -> 0 = Day, 1 = Night (ie: post-sunset)
+* `Calibrate` will trigger a new webcam capture
+* `Inhibit` will inhibit DIMMER module. Useful where "org.freedesktop.PowerManagement.Inhibit" API is not supported.
 
-## Bus Properties
-Moreover, some bus properties are exposed too.
+### Read-Only Bus Properties
 
-| Prop | OUT | OUT values | Emits-Change |
-|-|:-:|-|:-:|
-| Version | s | Clight version | |
-| Sunrise | t | Sunrise time in seconds since epoch | ✔ |
-| Sunset | t | Sunset time in seconds since epoch | ✔ |
-| Time | i | Current daytime: 0 -> Day, 1 -> Night, 2 -> Inside an event | ✔ |
-| Dimmed | b | Whether clight is in dimmed state | ✔ |
-| CurrentBrPct | d | Current brightness percentage | ✔ |
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| Version | s | Clight version | | ✔ |
+| Sunrise | t | Sunrise time in seconds since epoch | ✔ | |
+| Sunset | t | Sunset time in seconds since epoch | ✔ | |
+| Time | i | Current daytime: 0 -> Day, 1 -> Night, 2 -> Inside an event | ✔ | |
+| Dimmed | b | Whether clight is in dimmed state | ✔ | |
+| CurrentBrPct | d | Current brightness percentage | ✔ | |
+| Location | (dd) | Current user location as seen by Clight | ✔ | |
+
+## /org/clight/clight/Conf
+
+### Bus Methods
+
+| Method | IN | IN values | OUT | OUT values |
+|-|:-:|-|:-:|-|
+| Store | | | | |
+
+* `Store` will dump current configuration to user conf.
+
+### Read-Only Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| NoSmoothBacklight | b | Whether backlight transitions are smooth | | ✔ |
+| NoSmoothDimmer | b | Whether dimmer transitions are smooth | | ✔ |
+| NoSmoothGamma | b | Whether gamma transitions are smooth | | ✔ |
+| Location | (dd) | User-fixed location, as read by conf file | | ✔ |
+| Sunrise | s | User-fixed sunrise time, as read by conf file | | ✔ |
+| Sunset | s | User-fixed sunset time, as read by conf file | | ✔ |
+| NumCaptures | i | Number of captures to be taken | | |
+| SensorName | s | Sensor to be used | | |
+| BacklightSyspath | s | Backlight syspath of internal laptop's monitor | | |
+| EventDuration | i | Duration of an event | | |
+| DimmerPct | d | Dimmed state backlight level in pct | | |
+| Verbose | b | Whether verbose logging is enabled | | |
+| BacklightTransStep | d | Backlight step of each transition, in pct | | |
+| DimmerTransStep | d | Dimmer step of each transition, in pct | | |
+| GammaTransStep | i | Gamma step of each transition | | |
+| BacklightTransDuration | i | Backlight duration of each step's transition | | |
+| GammaTransDuration | i | Gamma duration of each step's transition | | |
+| DimmerTransDuration | i | Dimmer duration of each step's transition | | |
+| DayTemp | i | Daily screen temperature | | |
+| NightTemp | i | Night screen temperature | | |
+| AcCurvePoints | ad | Ambient brightness to backlight level curve points on AC | | |
+| BattCurvePoints | ad | Ambient brightness to backlight level curve points on BATT | | |
+
+## /org/clight/clight/Conf/Timeouts
+
+### Read-Only Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| AcDayCapture | i| Timeout between captures during the day on AC | | |
+| AcNightCapture | i| Timeout between captures during the night on AC | | |
+| AcEventCapture | i| Timeout between captures during an event on AC | | |
+| BattDayCapture | i| Timeout between captures during the day on BATT | | |
+| BattNightCapture | i| Timeout between captures during the night on BATT | | |
+| BattEventCapture | i| Timeout between captures during an event on BATT | | |
+| AcDimmer | i| Timeout for dimmer on AC | | |
+| BattDimmer | i| Timeout for dimmer on BATT | | |
+| AcDpmsStandby | i| Timeout for dpms standby on AC | | |
+| AcDpmsSuspend | i| Timeout for dpms suspend on AC | | |
+| AcDpmsOff | i| Timeout for dpms off on AC | | |
+| BattDpmsStandby | i| Timeout for dpms standby on BATT | | |
+| BattDpmsSuspend | i| Timeout for dpms suspend on BATT | | |
+| BattDpmsOff | i| Timeout for dpms off on BATT | | |
