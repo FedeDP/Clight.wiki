@@ -39,7 +39,7 @@ It has three main object paths:
 
 * `Store` will dump current configuration to user conf.
 
-### Read-Only Bus Properties
+### Bus Properties
 
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
@@ -66,9 +66,12 @@ It has three main object paths:
 | AcCurvePoints | ad | Ambient brightness to backlight level curve points on AC | | |
 | BattCurvePoints | ad | Ambient brightness to backlight level curve points on BATT | | |
 
+* All above properties are writable, except for the CONST ones.  
+* When a property is written, its value will immediately be used.
+
 ## /org/clight/clight/Conf/Timeouts
 
-### Read-Only Bus Properties
+### Bus Properties
 
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
@@ -86,3 +89,6 @@ It has three main object paths:
 | BattDpmsStandby | i| Timeout for dpms standby on BATT | | |
 | BattDpmsSuspend | i| Timeout for dpms suspend on BATT | | |
 | BattDpmsOff | i| Timeout for dpms off on BATT | | |
+
+* All above properties are writable, except for the CONST ones.  
+* When a property is written, its value will immediately be used.
