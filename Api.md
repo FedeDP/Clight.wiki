@@ -90,5 +90,4 @@ It has three main object paths:
 | BattDpmsSuspend | i| Timeout for dpms suspend on BATT | | |
 | BattDpmsOff | i| Timeout for dpms off on BATT | | |
 
-* All above properties are writable, except for the CONST ones.  
-* When a property is written, its value will immediately be used.
+* When a timeout property is written, its value will immediately be used.
