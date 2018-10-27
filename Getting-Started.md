@@ -9,6 +9,7 @@ Finally, it can dim your screen after a timeout.
 * external signals catching (sigint/sigterm)
 * systemd user unit shipped
 * a quick single capture mode (ie: do captures, change screen brightness and leave) is provided through a desktop file.
+* Desktop file provides 2 more actions: "inhibit dimmer" and "resume dimmer"
 * GAMMA support: it will compute sunset and sunrise and will automatically change screen temperature (just like redshift does) -> **X only**
 * DIMMER support: it will dim your screen after specified timeout of user inactivity (ie: no mouse/keyboard) -> **X only**
 * DPMS support: it will set desired dpms timeouts for AC/batt states. -> **X only**
