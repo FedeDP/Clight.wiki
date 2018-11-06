@@ -22,8 +22,8 @@ It has three main object paths:
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
 | Version | s | Clight version | | ✔ |
-| Sunrise | t | Sunrise time in seconds since epoch | ✔ | |
-| Sunset | t | Sunset time in seconds since epoch | ✔ | |
+| Sunrise | t | Next sunrise time in seconds since epoch | ✔ | |
+| Sunset | t | Next sunset time in seconds since epoch | ✔ | |
 | Time | i | Current daytime: 0 -> Day, 1 -> Night, 2 -> Inside an event | ✔ | |
 | Dimmed | b | Whether clight is in dimmed state | ✔ | |
 | CurrentBrPct | d | Current brightness percentage | ✔ | |
@@ -43,12 +43,12 @@ It has three main object paths:
 
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
-| NoSmoothBacklight | b | Whether backlight transitions are smooth | | ✔ |
-| NoSmoothDimmer | b | Whether dimmer transitions are smooth | | ✔ |
-| NoSmoothGamma | b | Whether gamma transitions are smooth | | ✔ |
 | Location | (dd) | User-fixed location, as read by conf file | | ✔ |
 | Sunrise | s | User-fixed sunrise time, as read by conf file | | ✔ |
 | Sunset | s | User-fixed sunset time, as read by conf file | | ✔ |
+| NoSmoothBacklight | b | Whether backlight transitions are smooth | | |
+| NoSmoothDimmer | b | Whether dimmer transitions are smooth | | |
+| NoSmoothGamma | b | Whether gamma transitions are smooth | | |
 | NumCaptures | i | Number of captures to be taken | | |
 | SensorName | s | Sensor to be used | | |
 | BacklightSyspath | s | Backlight syspath of internal laptop's monitor | | |
