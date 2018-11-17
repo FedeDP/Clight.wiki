@@ -26,7 +26,8 @@ It has three main object paths:
 | Sunset | t | Next sunset time in seconds since epoch | ✔ | |
 | Time | i | Current daytime: 0 -> Day, 1 -> Night, 2 -> Inside an event | ✔ | |
 | Dimmed | b | Whether clight is in dimmed state | ✔ | |
-| CurrentBrPct | d | Current brightness percentage | ✔ | |
+| CurrentBlPct | d | Current backlight percentage | ✔ | |
+| CurrentAmbientBr | d | Latest ambient brightness | ✔ | |
 | Location | (dd) | Current user location as seen by Clight | ✔ | |
 
 ## /org/clight/clight/Conf
