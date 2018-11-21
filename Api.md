@@ -44,6 +44,8 @@ It has three main object paths:
 
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
+| NoAutoCalib | b | Whether auto calibration is disabled | | ✔ |
+| NoKbdCalib | b | Whether keyboard backlight calibration is disabled | | ✔ |
 | Location | (dd) | User-fixed location, as read by conf file | | ✔ |
 | Sunrise | s | User-fixed sunrise time, as read by conf file | | ✔ |
 | Sunset | s | User-fixed sunset time, as read by conf file | | ✔ |
@@ -66,6 +68,7 @@ It has three main object paths:
 | NightTemp | i | Night screen temperature | | |
 | AcCurvePoints | ad | Ambient brightness to backlight level curve points on AC | | |
 | BattCurvePoints | ad | Ambient brightness to backlight level curve points on BATT | | |
+| ShutterThreshold | d | Shuttered capture threshold | | | 
 
 * All above properties are writable, except for the CONST ones.  
 * When a property is written, its value will immediately be used.
