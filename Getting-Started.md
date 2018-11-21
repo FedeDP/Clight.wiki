@@ -5,10 +5,9 @@ Finally, it can dim your screen after a timeout.
 
 ## Main Features
 * very lightweight
-* fully valgrind and cppcheck clean
-* external signals catching (sigint/sigterm)
-* systemd user unit shipped
-* a quick single capture mode (ie: do captures, change screen brightness and leave) is provided through a desktop file.
+* Lots of [configurations](https://github.com/FedeDP/Clight/wiki/Config) available
+* conf file placed in both /etc/default and $XDG_CONFIG_HOME (fallbacks to $HOME/.config/) support
+* A desktop files provides an easy way to quickly take a screen calibration
 * Desktop file provides 2 more actions: "inhibit dimmer" and "resume dimmer"
 * GAMMA support: it will compute sunset and sunrise and will automatically change screen temperature (just like redshift does) -> **X only**
 * DIMMER support: it will dim your screen after specified timeout of user inactivity (ie: no mouse/keyboard) -> **X only**
@@ -19,27 +18,17 @@ Location received will be then cached when clight exit. This way, if no internet
 * --sunrise/--sunset times user-specified support: gamma nightly temp will be setted at sunset time, daily temp at sunrise time.
 * nice log file, placed in $HOME/.clight.log
 * more frequent captures inside "events": an event starts by default 30mins before sunrise/sunset and ends 30mins after. Configurable.
-* conf file placed in both /etc/default and $XDG_CONFIG_HOME (fallbacks to $HOME/.config/) support
-* Lots of configurations available
-* only 1 clight instance can be running for each user.
-* sweet inter-modules dependencies management system with "modules"(BRIGHTNESS, GAMMA, LOCATION, etc etc) lazy loading: every module will only be started at the right time, eg: GAMMA module will only be started after a location has been retrieved. Moreover, modules gets gracefully auto-disabled where unsupported (eg: GAMMA on non-X environments)
 * UPower support, to set longer timeouts between captures while on battery, in order to save some energy.
 * You can specify curve points to be used to match ambient brightness to screen backlight from config file. For more info, see [Polynomial fit](https://github.com/FedeDP/Clight#polynomial-fit) section below.
 * Clight supports org.freedesktop.PowerManagement.Inhibit interface. Thus, when for example watching a youtube video from chromium, dimmer module won't dim your screen.
 * Supports both internal laptop monitor and external monitors (thus desktop PCs too), thanks to [ddcutil](https://github.com/rockowitz/ddcutil).
+* Supports keyboard backlight calibration through UPower
 * Autodisable brightness module on PCs without webcam
-* Check clightd version on clight startup
-* Smooth gamma/dimmer/backlight transitions
+* Smooth gamma/dimmer/backlight transitions (can be disabled)
+* User can disable autocalibration (BACKLIGHT and GAMMA). This is useful in case you wish to leave your webcam covered all the time except when you manually trigger a calibration
 * Nice dbus interface
 
-### Valgrind is run with:
-
-    $ alias valgrind='valgrind --tool=memcheck --leak-check=full --track-origins=yes --show-leak-kinds=all -v'
-
-### Cppcheck is run with:
-
-    $  cppcheck --enable=style --enable=performance --enable=unusedFunction
-
+**Please note that only 1 clight instance can be running for each user.**
 
 ## Will it eat my battery?
 No, it won't. Clight aims to be very power friendly. In fact, thanks to blocking I/O, it uses CPU only when needed.  
