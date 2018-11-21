@@ -2,7 +2,7 @@ Clight is a C user daemon utility that aims to fully manage your display.
 It will automagically change screen backlight level **for all monitors, even external ones,** to match ambient brightness, as computed by capturing frames from **webcam** or from an **ALS device**.  
 It can adjust your keyboard backlight too.   
 Moreover, it can manage your screen temperature, just like redshift does.  
-Finally, it can dim your screen after a timeout.
+Finally, it can dim your screen after a timeout, and manage DPMS timeouts.
 
 ## Main Features
 * very lightweight
