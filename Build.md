@@ -6,6 +6,7 @@
 * gsl (gsl/gsl_multifit.h, gsl/gsl_statistics_double.h)
 * libconfig (libconfig.h)
 * gcc or clang
+* cmake >= 3.5
 
 ### Runtime deps:
 * shared objects from build libraries
@@ -13,12 +14,16 @@
 
 ### Optional runtime deps:
 * Geoclue2 to automatically retrieve user location (no geoclue and no user position specified will disable GAMMA support)
-* Upower to honor timeouts between captures, to use different ambient brightness -> screen backlight matching coefficients, to change dimmer timeout and to change dpms timeouts depending on ac state.
+* Upower to honor timeouts between captures, to use different ambient brightness -> screen backlight matching coefficients, to change dimmer timeout and to change dpms timeouts depending on ac state.  
+It is also used to add support for keyboard backlight.
 
 ## How to build
 
 To build clight, after installing proper dependencies, you just need to issue a:
 
+    $ mkdir build
+    $ cd build
+    $ cmake ../
     $ make
 
 And, eventually, to install it:
@@ -26,6 +31,3 @@ And, eventually, to install it:
     # make install
 
 That's it.
-To Uninstall:
-
-    # make uninstall
