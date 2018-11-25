@@ -9,6 +9,9 @@
 * cmake >= 3.5
 * pkg-config
 
+### Optional build deps
+* bash-completion (needed only if you wish to have a bash completion script for clight)
+
 ### Runtime deps:
 * shared objects from build libraries
 * [clightd](https://github.com/FedeDP/Clightd) >= 2.0
