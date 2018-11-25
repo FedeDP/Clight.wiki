@@ -7,6 +7,7 @@
 * libconfig (libconfig.h)
 * gcc or clang
 * cmake >= 3.5
+* pkg-config
 
 ### Runtime deps:
 * shared objects from build libraries
