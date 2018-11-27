@@ -106,9 +106,9 @@ For each [Module](https://github.com/FedeDP/Clight/wiki/Modules) in Clight, its 
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
 | BACKLIGHT | u | Module' state | | ✔ |
-| LOCATION | u | Module' stateC | | ✔ |
+| LOCATION | u | Module' state | | ✔ |
 | UPOWER | u | Module' state | | ✔ |
-| GAMMA | u | Module' stateT | | ✔ |
+| GAMMA | u | Module' state | | ✔ |
 | SIGNAL | u | Module' state | | ✔ |
 | BUS | u | Module' state | | ✔ |
 | DIMMER | u | Module' state | | ✔ |
