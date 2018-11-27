@@ -79,19 +79,42 @@ It has three main object paths:
 
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
-| AcDayCapture | i| Timeout between captures during the day on AC | | |
-| AcNightCapture | i| Timeout between captures during the night on AC | | |
-| AcEventCapture | i| Timeout between captures during an event on AC | | |
-| BattDayCapture | i| Timeout between captures during the day on BATT | | |
-| BattNightCapture | i| Timeout between captures during the night on BATT | | |
-| BattEventCapture | i| Timeout between captures during an event on BATT | | |
-| AcDimmer | i| Timeout for dimmer on AC | | |
-| BattDimmer | i| Timeout for dimmer on BATT | | |
-| AcDpmsStandby | i| Timeout for dpms standby on AC | | |
-| AcDpmsSuspend | i| Timeout for dpms suspend on AC | | |
-| AcDpmsOff | i| Timeout for dpms off on AC | | |
-| BattDpmsStandby | i| Timeout for dpms standby on BATT | | |
-| BattDpmsSuspend | i| Timeout for dpms suspend on BATT | | |
-| BattDpmsOff | i| Timeout for dpms off on BATT | | |
+| AcDayCapture | i | Timeout between captures during the day on AC | | |
+| AcNightCapture | i | Timeout between captures during the night on AC | | |
+| AcEventCapture | i | Timeout between captures during an event on AC | | |
+| BattDayCapture | i | Timeout between captures during the day on BATT | | |
+| BattNightCapture | i | Timeout between captures during the night on BATT | | |
+| BattEventCapture | i | Timeout between captures during an event on BATT | | |
+| AcDimmer | i | Timeout for dimmer on AC | | |
+| BattDimmer | i | Timeout for dimmer on BATT | | |
+| AcDpmsStandby | i | Timeout for dpms standby on AC | | |
+| AcDpmsSuspend | i | Timeout for dpms suspend on AC | | |
+| AcDpmsOff | i | Timeout for dpms off on AC | | |
+| BattDpmsStandby | i | Timeout for dpms standby on BATT | | |
+| BattDpmsSuspend | i | Timeout for dpms suspend on BATT | | |
+| BattDpmsOff | i | Timeout for dpms off on BATT | | |
 
 * When a timeout property is written, its value will immediately be used.
+
+
+## /org/clight/clight/Modules
+
+For each [Module](https://github.com/FedeDP/Clight/wiki/Modules) in Clight, its state is exported.  
+
+### Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| BACKLIGHT | u | Module' state | | ✔ |
+| LOCATION | u | Module' stateC | | ✔ |
+| UPOWER | u | Module' state | | ✔ |
+| GAMMA | u | Module' stateT | | ✔ |
+| SIGNAL | u | Module' state | | ✔ |
+| BUS | u | Module' state | | ✔ |
+| DIMMER | u | Module' state | | ✔ |
+| DPMS | u | Module' state | | ✔ |
+| XORG | u | Module' state | | ✔ |
+| INHIBIT | u | Module' state | | ✔ |
+| USERBUS | u | Module' state | | ✔ |
+| CLIGHTD | u | Module' state | | ✔ |
+| INTERFACE | u | Module' state | | ✔ |
