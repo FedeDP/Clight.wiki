@@ -11,3 +11,4 @@ Welcome to the Clight wiki!
     * [/org/clight/clight](https://github.com/FedeDP/Clight/wiki/Api#orgclightclight)
     * [/org/clight/clight/Conf](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconf)
     * [/org/clight/clight/Conf/Timeouts](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconftimeouts)
+    * [/org/clight/clight/Modules](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightmodules)
