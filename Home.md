@@ -8,3 +8,6 @@ Welcome to the Clight wiki!
 5. [Config](https://github.com/FedeDP/Clight/wiki/Config)
 6. [Modules](https://github.com/FedeDP/Clight/wiki/Modules)
 7. [Bus API](https://github.com/FedeDP/Clight/wiki/Api)
+    * [/org/clight/clight](https://github.com/FedeDP/Clight/wiki/Api#orgclightclight)
+    * [/org/clight/clight/Conf](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconf)
+    * [/org/clight/clight/Conf/Timeouts](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconftimeouts)
