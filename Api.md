@@ -17,7 +17,7 @@ It has three main object paths:
 * `Calibrate` will trigger a new webcam capture
 * `Inhibit` will inhibit DIMMER module. Useful where "org.freedesktop.PowerManagement.Inhibit" API is not supported.
 
-### Read-Only Bus Properties
+### Bus Properties
 
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
