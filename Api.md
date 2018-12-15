@@ -24,7 +24,7 @@ It has three main object paths:
 | Version | s | Clight version | | ✔ |
 | Sunrise | t | Next sunrise time in seconds since epoch | ✔ | |
 | Sunset | t | Next sunset time in seconds since epoch | ✔ | |
-| Time | i | Current daytime: 0 -> Day, 1 -> Night, 2 -> Inside an event | ✔ | |
+| Time | i | Current daytime: 0 -> Day, 1 -> Night | ✔ | |
 | InEvent| b | Whether clight is inside an event | ✔ | |
 | Dimmed | b | Whether clight is in dimmed state | ✔ | |
 | CurrentBlPct | d | Current backlight percentage | ✔ | |
