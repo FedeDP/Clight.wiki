@@ -34,5 +34,5 @@ bus.add_signal_receiver(
 loop = GLib.MainLoop().run()
 ```
 
-Note that `lookandfeeltool` is a KDE tool. Gnome surely has its own tool.
+Note that `lookandfeeltool` is a KDE tool. Gnome surely has its own tool.  
 Happy scripting!
