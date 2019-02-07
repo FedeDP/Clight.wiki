@@ -4,6 +4,12 @@ It can adjust your keyboard backlight too.
 Moreover, it can manage your screen temperature, just like redshift does.  
 Finally, it can dim your screen after a timeout, and manage DPMS timeouts.
 
+## Naming
+Name _Clight_ was inspired by some different sources.  
+First of all it obviously stands for [C Light](https://en.wikipedia.org/wiki/Speed_of_light).  
+It also contains a small pun as in "See Light".  
+Finally, "C Light" where "C" points to its programming language, and "Light" being both its main topic and its strive to be very lightweight.
+
 ## Main Features
 * very lightweight
 * Lots of [configurations](https://github.com/FedeDP/Clight/wiki/Config) available
