@@ -8,12 +8,16 @@
 * gcc or clang
 * cmake >= 3.5
 * pkg-config
+* dbus-1 (needed to let pkg-config find SESSION_BUS_DIR variable)
 
 ### Optional build deps
 * bash-completion (needed only if you wish to have a bash completion script for clight)
 
 ### Runtime deps:
-* shared objects from build libraries
+* libsystemd
+* libpopt
+* gsl
+* libconfig
 * [clightd](https://github.com/FedeDP/Clightd) >= 2.0
 
 ### Optional runtime deps:
