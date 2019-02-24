@@ -131,5 +131,5 @@ bus.add_signal_receiver(
 loop = GLib.MainLoop().run()
 ```
 
-Thanks @yochananmarqos for Gnome and Cinnamon scripts!  
+Thanks [@yochananmarqos](https://github.com/yochananmarqos) for Gnome and Cinnamon scripts!  
 Happy scripting!
