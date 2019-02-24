@@ -12,4 +12,4 @@ Welcome to the Clight wiki!
     * [/org/clight/clight/Conf](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconf)
     * [/org/clight/clight/Conf/Timeouts](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconftimeouts)
     * [/org/clight/clight/Modules](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightmodules)
-8. [DE Scripts](https://github.com/FedeDP/Clight/wiki/DE-Integration)
+8. [DE Integrations](https://github.com/FedeDP/Clight/wiki/DE-Integration)
