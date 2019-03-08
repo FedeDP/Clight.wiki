@@ -46,6 +46,7 @@ As Clight does depend upon [Clightd](https://github.com/FedeDP/Clightd) and Clig
 
 ```
 #!/bin/sh
+
 echo "Building Clight and its dependencies..."
 echo "* Getting Sources from git "
 git clone https://github.com/FedeDP/Clight.git
@@ -58,7 +59,7 @@ echo "Building ddcutil"
 ./autogen.sh
 ./configure --prefix=/usr
 make
-make install
+sudo make install
 cd ..
 
 cd libmodule
@@ -67,7 +68,7 @@ mkdir build
 cd build
 cmake ../
 make
-make install
+sudo make install
 cd ../..
 
 cd Clightd
@@ -82,7 +83,7 @@ cmake \
         -DENABLE_DDC=1 -DENABLE_GAMMA=1 -DENABLE_IDLE=1 -DENABLE_DPMS=1 \
         ..
 make
-make install
+sudo make install
 cd ../..
 
 cd Clight
@@ -96,5 +97,7 @@ cmake \
         -DCMAKE_BUILD_TYPE="Release" \
         ..
 make
-make install
+sudo make install
+
+echo "Done...Enjoy Clight!"
 ```
