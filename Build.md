@@ -55,7 +55,7 @@ git clone https://github.com/FedeDP/libmodule.git
 git clone https://github.com/rockowitz/ddcutil.git
 
 cd ddcutil
-echo "Building ddcutil"
+echo "* Building ddcutil"
 ./autogen.sh
 ./configure --prefix=/usr
 make
@@ -63,7 +63,7 @@ sudo make install
 cd ..
 
 cd libmodule
-echo "Building Libmodule"
+echo "* Building Libmodule"
 mkdir build
 cd build
 cmake ../
@@ -72,7 +72,7 @@ sudo make install
 cd ../..
 
 cd Clightd
-echo "Building clightd"
+echo "* Building clightd"
 mkdir build
 cd build
 cmake \
@@ -87,7 +87,7 @@ sudo make install
 cd ../..
 
 cd Clight
-echo "Building clight"
+echo "* Building clight"
 mkdir build
 cd build
 cmake \
