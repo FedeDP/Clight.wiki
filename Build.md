@@ -40,12 +40,61 @@ And, eventually, to install it:
 
 That's it.
 
-**It is fully valgrind and cppcheck clean.**
+## Dealing with dependencies
 
-### Valgrind is run with:
+As Clight does depend upon [Clightd](https://github.com/FedeDP/Clightd) and Clightd in turn depends upon [libmodule](https://github.com/FedeDP/libmodule), user [brianread108](https://github.com/brianread108) developed a tiny build script that automatically manages all dependencies:
 
-    $ alias valgrind='valgrind --tool=memcheck --leak-check=full --track-origins=yes --show-leak-kinds=all -v'
+```
+#!/bin/sh
+echo "Building Clight and its dependencies..."
+echo "* Getting Sources from git "
+git clone https://github.com/FedeDP/Clight.git
+git clone https://github.com/FedeDP/Clightd.git
+git clone https://github.com/FedeDP/libmodule.git
+git clone https://github.com/rockowitz/ddcutil.git
 
-### Cppcheck is run with:
+cd ddcutil
+echo "Building ddcutil"
+./autogen.sh
+./configure --prefix=/usr
+make
+make install
+cd ..
 
-    $  cppcheck --enable=style --enable=performance --enable=unusedFunction
+cd libmodule
+echo "Building Libmodule"
+mkdir build
+cd build
+cmake ../
+make
+make install
+cd ../..
+
+cd Clightd
+echo "Building clightd"
+mkdir build
+cd build
+cmake \
+        -G "Unix Makefiles" \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib \
+        -DCMAKE_BUILD_TYPE="Release" \
+        -DENABLE_DDC=1 -DENABLE_GAMMA=1 -DENABLE_IDLE=1 -DENABLE_DPMS=1 \
+        ..
+make
+make install
+cd ../..
+
+cd Clight
+echo "Building clight"
+mkdir build
+cd build
+cmake \
+        -G "Unix Makefiles" \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib \
+        -DCMAKE_BUILD_TYPE="Release" \
+        ..
+make
+make install
+```
