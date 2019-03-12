@@ -1,7 +1,8 @@
 ## Submitting bug reports
 
-Before submitting any bug report, please try to run clight with "verbose" option enabled.  
-Then upload clight log in your issue.
+Before submitting any bug report, please try to run clight with `--verbose` option enabled.  
+Then upload clight log in your issue.  
+Clight's log is located in `$HOME/.clight.log`.
 
 ## Geoclue issues
 If you have got any issue with geoclue, please try to append following lines to /etc/geoclue/geoclue.conf:
