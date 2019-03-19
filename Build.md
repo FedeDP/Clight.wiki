@@ -1,6 +1,9 @@
 ## Dependencies
 
 **Please note that at least on Ubuntu and Fedora, _-devel_ packages are splitted from their main package. You'll need them.**
+
+**Remember to install your distro devel packages too, eg: `build-essential` on Ubuntu or `base-devel` on arch.**
+
 ### Build deps
 * libsystemd >= 221 (systemd/sd-bus.h) or elogind (elogind/sd-bus.h)
 * libpopt (popt.h)
