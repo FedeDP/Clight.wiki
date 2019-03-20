@@ -102,7 +102,7 @@ It has three main object paths:
 
 For each [Module](https://github.com/FedeDP/Clight/wiki/Modules) in Clight, its state is exported.  
 
-### Bus Properties
+### Read-only Bus Properties
 
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
