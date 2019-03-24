@@ -38,9 +38,24 @@ To build clight, after installing proper dependencies, you just need to issue a:
     $ cmake ../
     $ make
 
-And, eventually, to install it:
+Installation - Generic OS
+-------------------------
 
     # make install
+
+Installation - Red Hat
+----------------------
+
+    $ cpack -G RPM
+
+And finally install generated RPM package.
+
+Installation - Debian
+---------------------
+
+    $ cpack -G DEB
+
+And finally install generated DEB package.
 
 That's it.
 
