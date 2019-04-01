@@ -2,9 +2,9 @@
 
 As clight strives to be a 0-conf software, it ships a xdg autostart desktop file.  
 This way, if your DE is xdg-compliant, clight will be automatically started for you.  
-If your DE is not xdg-compliant or you are running a WM, please add `clight` to your starting script (eg: .xinitrc).
+If your DE is not xdg-compliant or you are running any WM, please add `clight` to your startup scripts (eg: .xinitrc).
 
-Finally, a desktop file to take a fast screen backlight recalibration, useful to be binded to a keyboard shortcut, is installed too, and it will show up in your applications menu.  
+Moreover, a desktop file to take a fast screen backlight recalibration, useful to be binded to a keyboard shortcut, is installed too, and it will show up in your applications menu. It has a couple of more actions: pause and resume screen dimmer.  
 
 **Remember to enable Clightd systemd unit!**  
 `sudo systemctl enable clightd.service`
