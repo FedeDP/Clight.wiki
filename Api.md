@@ -60,16 +60,19 @@ It has three main object paths:
 | DimmerPct | d | Dimmed state backlight level in pct | | |
 | Verbose | b | Whether verbose logging is enabled | | |
 | BacklightTransStep | d | Backlight step of each transition, in pct | | |
-| DimmerTransStep | d | Dimmer step of each transition, in pct | | |
+| DimmerTransStepEnter | d | Dimmer step of each transition, in pct, while dimming | | |
+| DimmerTransStepExit | d | Dimmer step of each transition, in pct, while undimming | | |
 | GammaTransStep | i | Gamma step of each transition | | |
 | BacklightTransDuration | i | Backlight duration of each step's transition | | |
 | GammaTransDuration | i | Gamma duration of each step's transition | | |
-| DimmerTransDuration | i | Dimmer duration of each step's transition | | |
+| DimmerTransDurationEnter | i | Dimmer duration of each step's transition, while dimming | | |
+| DimmerTransDurationExit | i | Dimmer duration of each step's transition, while undimming | | |
 | DayTemp | i | Daily screen temperature | | |
 | NightTemp | i | Night screen temperature | | |
 | AcCurvePoints | ad | Ambient brightness to backlight level curve points on AC | | |
 | BattCurvePoints | ad | Ambient brightness to backlight level curve points on BATT | | |
 | ShutterThreshold | d | Shuttered capture threshold | | | 
+| GammaLongTransition | b | Whether redshift-like gamma transition is enabled | | | 
 
 * All above properties are writable, except for the CONST ones.  
 * When a property is written, its value will immediately be used.
