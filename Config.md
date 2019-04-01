@@ -3,6 +3,12 @@ A global config file is shipped with clight. It is installed in /etc/default/cli
 You can customize it or you can copy it in your $XDG_CONFIG_HOME folder (fallbacks to $HOME/.config/) and customize it there.  
 Both files are checked when clight starts, in this order: global -> user-local -> cmdline opts.  
 
+## Custom config file
+Moreover, since Clight 3.2, you can specify your own config file from cmdline, effectively overriding settings from other conf files.  
+This means that new config chain will become:  global -> user-local -> cmdline opts -> custom conf.  
+Your custom conf will only override conf options it contains.  
+It is useful when eg: starting clight from an user cron job, that would set sunrise and sunset to eg: 7:30/18 times during work days, and different ones during weekends.
+
 ## CmdLine options
 For cmdline options, check clight [-?|--help] [--usage].  
 Note that a bash autocompletion script is installed together with clight.
