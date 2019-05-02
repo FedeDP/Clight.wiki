@@ -1,5 +1,7 @@
 ## Starting clight
 
+**Please note that only 1 clight instance can be running for each user.**
+
 As clight strives to be a 0-conf software, it ships a xdg autostart desktop file.  
 This way, if your DE is xdg-compliant, clight will be automatically started for you.  
 If your DE is not xdg-compliant or you are running any WM, please add `clight` to your startup scripts (eg: .xinitrc).
