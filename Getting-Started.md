@@ -12,7 +12,7 @@ Finally, "C Light" where "C" points to its programming language, and "Light" bei
 
 ## Main Features
 
-**Please refer to clight [conf file](https://github.com/FedeDP/Clight/blob/master/Extra/clight.conf) for more informations on each feature!**
+**Please refer to clight [conf file](https://github.com/FedeDP/Clight/blob/master/Extra/clight.conf) for more informations about each feature!**
 
 * Very lightweight
 * Lots of [configurations](https://github.com/FedeDP/Clight/wiki/Config) available
