@@ -35,7 +35,7 @@ Location received will be then cached when clight exit. This way, if no internet
 * It detects whenever an USB webcam is attached/detached and resumes/pauses backlight module.
 * Smooth gamma/dimmer/backlight transitions (can be disabled)
 * User can disable autocalibration (BACKLIGHT and GAMMA). This is useful in case you wish to leave your webcam covered all the time except when you manually trigger a calibration
-* Nice dbus interface
+* It ships a nice [dbus interface](https://github.com/FedeDP/Clight/wiki/Api)
 * It supports a custom conf file to be parsed in addition to global and user ones. This is useful when eg: starting clight with a script that uses different configurations for weekdays and weekends.
 * It supports very long gamma transitioning, similar to redshift or win10 ones.
 * It supports ambient-brightness-based gamma; it means that screen temperature will be updated to match ambient brightness instead of sunrise/sunset based, using same curve specified for backlight.
