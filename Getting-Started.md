@@ -41,8 +41,6 @@ Location received will be then cached when clight exit. This way, if no internet
 * It supports ambient-brightness-based gamma; it means that screen temperature will be updated to match ambient brightness instead of sunrise/sunset based, using same curve specified for backlight.
 * It ships an autocompletion script for bash
 
-**Please note that only 1 clight instance can be running for each user.**
-
 ## Will it eat my battery?
 No, it won't. Clight aims to be very power friendly. In fact, thanks to blocking I/O, it uses CPU only when needed.  
 Moreover, being very lightweight on resources helps too. Indeed, it will probably help you saving some battery, by setting correct screen backlight for current ambient brightness (thus avoiding wasting battery on max backlight level).  
