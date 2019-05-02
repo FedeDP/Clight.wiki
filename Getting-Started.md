@@ -11,6 +11,9 @@ It also contains a small pun as in "See Light".
 Finally, "C Light" where "C" points to its programming language, and "Light" being both its main topic and its strive to be very lightweight.
 
 ## Main Features
+
+**Please refer to clight [conf file](https://github.com/FedeDP/Clight/blob/master/Extra/clight.conf) for more informations on each feature!**
+
 * Very lightweight
 * Lots of [configurations](https://github.com/FedeDP/Clight/wiki/Config) available
 * It supports per-user conf file placed $XDG_CONFIG_HOME/clight.conf (fallbacks to $HOME/.config/), and a global one (/etc/default/clight.conf)
