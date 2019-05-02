@@ -39,6 +39,7 @@ Location received will be then cached when clight exit. This way, if no internet
 * It supports a custom conf file to be parsed in addition to global and user ones. This is useful when eg: starting clight with a script that uses different configurations for weekdays and weekends.
 * It supports very long gamma transitioning, similar to redshift or win10 ones.
 * It supports ambient-brightness-based gamma; it means that screen temperature will be updated to match ambient brightness instead of sunrise/sunset based, using same curve specified for backlight.
+* It ships an autocompletion script for bash
 
 **Please note that only 1 clight instance can be running for each user.**
 
