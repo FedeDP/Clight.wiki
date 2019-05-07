@@ -4,7 +4,7 @@ It can adjust your keyboard backlight too.
 Moreover, it can manage your screen temperature, just like redshift does.  
 Finally, it can dim your screen after a timeout, and manage DPMS timeouts.
 
-## Naming
+## Name origin
 Name _Clight_ was inspired by some different sources.  
 First of all it obviously stands for [C Light](https://en.wikipedia.org/wiki/Speed_of_light).  
 It also contains a small pun as in "See Light".  
@@ -42,6 +42,6 @@ Location received will be then cached when clight exit. This way, if no internet
 * It ships an autocompletion script for bash
 
 ## Will it eat my battery?
-No, it won't. Clight aims to be very power friendly. In fact, thanks to blocking I/O, it uses CPU only when needed.  
+No, it won't. Clight aims to be very power friendly. In fact, thanks to I/O multiplexing, it uses CPU only when needed.  
 Moreover, being very lightweight on resources helps too. Indeed, it will probably help you saving some battery, by setting correct screen backlight for current ambient brightness (thus avoiding wasting battery on max backlight level).  
 Finally, remember that webcam is not always on; it is used only when needed with timeouts between clusters of captures thoroughly thought and configurable (with longer timeouts while on battery).
