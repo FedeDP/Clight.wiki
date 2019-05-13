@@ -47,12 +47,12 @@ It has three main object paths:
 
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
-| NoAutoCalib | b | Whether auto calibration is disabled | | ✔ |
-| NoKbdCalib | b | Whether keyboard backlight calibration is disabled | | ✔ |
-| AmbientGamma | b | Whether ambient-brightness gamma is enabled | | ✔ |
 | Location | (dd) | User-fixed location, as read by conf file | | ✔ |
 | Sunrise | s | User-fixed sunrise time, as read by conf file | | ✔ |
 | Sunset | s | User-fixed sunset time, as read by conf file | | ✔ |
+| NoAutoCalib | b | Whether auto calibration is disabled | | |
+| NoKbdCalib | b | Whether keyboard backlight calibration is disabled | | |
+| AmbientGamma | b | Whether ambient-brightness gamma is enabled | | |
 | NoSmoothBacklight | b | Whether backlight transitions are smooth | | |
 | NoSmoothDimmerEnter | b | Whether dimmer entering transitions are smooth | | |
 | NoSmoothDimmerExit | b | Whether dimmer leaving transitions are smooth | | |
