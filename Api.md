@@ -28,7 +28,9 @@ It has three main object paths:
 | InEvent| b | Whether clight is inside an event | ✔ | |
 | Dimmed | b | Whether clight is in dimmed state | ✔ | |
 | CurrentBlPct | d | Current backlight percentage | ✔ | |
+| CurrentKbdPct | d | Current keyboard backlight percentage | ✔ | |
 | CurrentAmbientBr | d | Latest ambient brightness | ✔ | |
+| CurrentTemp | i | Current screen temperature | ✔ | |
 | Location | (dd) | Current user location as seen by Clight | ✔ | |
 
 ## /org/clight/clight/Conf
@@ -52,7 +54,8 @@ It has three main object paths:
 | Sunrise | s | User-fixed sunrise time, as read by conf file | | ✔ |
 | Sunset | s | User-fixed sunset time, as read by conf file | | ✔ |
 | NoSmoothBacklight | b | Whether backlight transitions are smooth | | |
-| NoSmoothDimmer | b | Whether dimmer transitions are smooth | | |
+| NoSmoothDimmerEnter | b | Whether dimmer entering transitions are smooth | | |
+| NoSmoothDimmerExit | b | Whether dimmer leaving transitions are smooth | | |
 | NoSmoothGamma | b | Whether gamma transitions are smooth | | |
 | NumCaptures | i | Number of captures to be taken | | |
 | SensorName | s | Sensor to be used | | |
