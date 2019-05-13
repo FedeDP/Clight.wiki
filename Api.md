@@ -43,13 +43,17 @@ It has three main object paths:
 
 * `Store` will dump current configuration to user conf.
 
-### Bus Properties
-
+### Read-only Bus Properties
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
 | Location | (dd) | User-fixed location, as read by conf file | | ✔ |
 | Sunrise | s | User-fixed sunrise time, as read by conf file | | ✔ |
 | Sunset | s | User-fixed sunset time, as read by conf file | | ✔ |
+
+### Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
 | NoAutoCalib | b | Whether auto calibration is disabled | | |
 | NoKbdCalib | b | Whether keyboard backlight calibration is disabled | | |
 | AmbientGamma | b | Whether ambient-brightness gamma is enabled | | |
@@ -78,7 +82,6 @@ It has three main object paths:
 | ShutterThreshold | d | Shuttered capture threshold | | | 
 | GammaLongTransition | b | Whether redshift-like gamma transition is enabled | | | 
 
-* All above properties are writable, except for the CONST ones.  
 * When a property is written, its value will immediately be used.
 
 ## /org/clight/clight/Conf/Timeouts
@@ -103,7 +106,6 @@ It has three main object paths:
 | BattDpmsOff | i | Timeout for dpms off on BATT | | |
 
 * When a timeout property is written, its value will immediately be used.
-
 
 ## /org/clight/clight/Modules
 
