@@ -132,5 +132,5 @@ loop = GLib.MainLoop().run()
 ```
 
 Thanks [@yochananmarqos](https://github.com/yochananmarqos) for Gnome and Cinnamon scripts!  
-You can even just change your wallpaper with similar script, or whatever you'll come up with!  
+You can even just change your wallpaper with similar scripts, or whatever you'll come up with!  
 Happy scripting!
