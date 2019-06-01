@@ -26,8 +26,8 @@ It has three main object paths:
 | Sunset | t | Next sunset time in seconds since epoch | ✔ | |
 | Time | i | Current daytime: 0 -> Day, 1 -> Night | ✔ | |
 | InEvent| b | Whether clight is inside an event | ✔ | |
-| DisplayState | i | Current display state (0 -> ON, 1 -> DIMMED, 2 -> OFF (DPMS) | ✔ | |
-| PmState | i | Current pm state (0 -> OFF, 1 -> INHIBITED by freedesktop, 2 -> INHIBITED by cligh api | ✔ | |
+| DisplayState | i | Current display state: <ul><li>0 -> ON</li><li>1 -> DIMMED</li><li>2 -> OFF (DPMS)</li></ul> | ✔ | |
+| PmState | i | Current pm state: <ul><li>0 -> OFF</li><li>1 -> INHIBITED by freedesktop</li><li>2 -> INHIBITED by cligh api</li></ul> | ✔ | |
 | CurrentBlPct | d | Current backlight percentage | ✔ | |
 | CurrentKbdPct | d | Current keyboard backlight percentage | ✔ | |
 | CurrentAmbientBr | d | Latest ambient brightness | ✔ | |
