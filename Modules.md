@@ -14,6 +14,6 @@ This means that these features are all enabled by default:
 | BRIGHTNESS | ✔ | ✔ | ✔ |
 | DIMMER | ✔ | ✔ | ✔ |
 | GAMMA | ✔ | | |
-| DPMS | ✔ | | |
+| DPMS | ✔ | | ✔ |
 
 **All these features can be turned off through cmdline and config file options.**
