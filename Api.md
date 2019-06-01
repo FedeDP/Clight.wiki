@@ -99,12 +99,8 @@ It has three main object paths:
 | BattEventCapture | i | Timeout between captures during an event on BATT | | |
 | AcDimmer | i | Timeout for dimmer on AC | | |
 | BattDimmer | i | Timeout for dimmer on BATT | | |
-| AcDpmsStandby | i | Timeout for dpms standby on AC | | |
-| AcDpmsSuspend | i | Timeout for dpms suspend on AC | | |
-| AcDpmsOff | i | Timeout for dpms off on AC | | |
-| BattDpmsStandby | i | Timeout for dpms standby on BATT | | |
-| BattDpmsSuspend | i | Timeout for dpms suspend on BATT | | |
-| BattDpmsOff | i | Timeout for dpms off on BATT | | |
+| AcDpms | i | Timeout for dpms on AC | | |
+| BattDpms | i | Timeout for dpms on BATT | | |
 
 * When a timeout property is written, its value will immediately be used.
 
