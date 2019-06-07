@@ -1,10 +1,10 @@
 Clight offers a very nice and clean Bus API; this should make quite simple to build an applet for it.  
 
 It has four main object paths: 
-* `/org/clight/clight`
-* `/org/clight/clight/Conf`
-* `/org/clight/clight/Conf/Timeouts`
-* `/org/clight/clight/Modules`
+* [/org/clight/clight](https://github.com/FedeDP/Clight/wiki/Api#orgclightclight)
+* [/org/clight/clight/Conf](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconf)
+* [/org/clight/clight/Conf/Timeouts](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconftimeouts)
+* [/org/clight/clight/Modules](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightmodules)
 
 ## /org/clight/clight
 
