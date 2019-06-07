@@ -1,9 +1,10 @@
 Clight offers a very nice and clean Bus API; this should make quite simple to build an applet for it.  
 
-It has three main object paths: 
+It has four main object paths: 
 * `/org/clight/clight`
 * `/org/clight/clight/Conf`
 * `/org/clight/clight/Conf/Timeouts`
+* `/org/clight/clight/Modules`
 
 ## /org/clight/clight
 
