@@ -35,7 +35,12 @@ To build clight, after installing proper dependencies, you just need to issue a:
 
     $ mkdir build
     $ cd build
-    $ cmake ../
+    $  cmake \
+        -G "Unix Makefiles" \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib \
+        -DCMAKE_BUILD_TYPE="Release" \
+        ..
     $ make
 
 Installation - Generic OS
