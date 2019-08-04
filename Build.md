@@ -31,7 +31,16 @@ It is also used to add support for keyboard backlight.
 
 ## How to build
 
-To build clight, after installing proper dependencies, you just need to issue a:
+Install needed dependencies;  
+On Ubuntu:
+
+    $ sudo apt install build-essential cmake libsystemd-dev libpopt-dev libconfig-dev libgsl-dev
+
+On Fedora:
+
+    $ sudo dnf install @development-tools cmake systemd-devel popt-devel libconfig-devel gsl-devel
+
+Then, to build clight you just need to issue a:
 
     $ mkdir build
     $ cd build
@@ -48,14 +57,14 @@ Installation - Generic OS
 
     # make install
 
-Installation - Red Hat
+Installation - Red Hat/Fedora
 ----------------------
 
     $ cpack -G RPM
 
 And finally install generated RPM package.
 
-Installation - Debian
+Installation - Debian/Ubuntu
 ---------------------
 
     $ cpack -G DEB
