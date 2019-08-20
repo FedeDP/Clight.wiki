@@ -44,7 +44,7 @@ Then, to build clight you just need to issue a:
 
     $ mkdir build
     $ cd build
-    $  cmake \
+    $ cmake \
         -G "Unix Makefiles" \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
