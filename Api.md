@@ -108,9 +108,11 @@ It has three main object paths:
 | BattDayCapture | i | Timeout between captures during the day on BATT | | |
 | BattNightCapture | i | Timeout between captures during the night on BATT | | |
 | BattEventCapture | i | Timeout between captures during an event on BATT | | |
-| AcDimmer | i | Timeout for dimmer on AC | | |
-| BattDimmer | i | Timeout for dimmer on BATT | | |
-| AcDpms | i | Timeout for dpms on AC | | |
-| BattDpms | i | Timeout for dpms on BATT | | |
+| AcDimmer | i | Timeout for DIMMER tool on AC | | |
+| BattDimmer | i | Timeout for DIMMER tool on BATT | | |
+| AcDpms | i | Timeout for DPMS tool on AC | | |
+| BattDpms | i | Timeout for DPMS tool on BATT | | |
+| AcScreen | i | Timeout for SCREEN tool on AC | | |
+| BattScreen | i | Timeout for SCREEN tool on BATT | | |
 
 * When a timeout property is written, its value will immediately be used.
