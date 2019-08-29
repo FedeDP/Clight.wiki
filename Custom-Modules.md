@@ -112,5 +112,5 @@ This is somewhat more complex and offers a nice overview of all the available po
 * To publish a message, you should M_PUB() your desired message's address.
 
 All in all, I think this is a really great way to customize your Clight experience!  
-For any doubt, do not hesitate to contact me!.  
+For any doubt, do not hesitate to contact me.  
 If you wrote a fresh new custom module, and you wish to share it with other, feel free to open a feature request and propose it to be installed as a skeleton :)
