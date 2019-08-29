@@ -1,10 +1,9 @@
 Clight offers a very nice and clean Bus API; this should make quite simple to build an applet for it.  
 
-It has four main object paths: 
+It has three main object paths: 
 * [/org/clight/clight](https://github.com/FedeDP/Clight/wiki/Api#orgclightclight)
 * [/org/clight/clight/Conf](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconf)
 * [/org/clight/clight/Conf/Timeouts](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconftimeouts)
-* [/org/clight/clight/Modules](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightmodules)
 
 ## /org/clight/clight
 
@@ -104,36 +103,3 @@ It has four main object paths:
 | BattDpms | i | Timeout for dpms on BATT | | |
 
 * When a timeout property is written, its value will immediately be used.
-
-## /org/clight/clight/Modules
-
-For each [Module](https://github.com/FedeDP/Clight/wiki/Modules) in Clight, its state is exported.  
-
-### Read-only Bus Properties
-
-| Prop | OUT | OUT values | Emits-Change | Const |
-|-|:-:|-|:-:|-|
-| BACKLIGHT | u | Module' state | ✔ | |
-| LOCATION | u | Module' state | ✔ | |
-| UPOWER | u | Module' state | ✔ | |
-| GAMMA | u | Module' state | ✔ | |
-| SIGNAL | u | Module' state | ✔ | |
-| BUS | u | Module' state | ✔ | |
-| DIMMER | u | Module' state | ✔ | |
-| DPMS | u | Module' state | ✔ | |
-| XORG | u | Module' state | ✔ | |
-| INHIBIT | u | Module' state | ✔ | |
-| USERBUS | u | Module' state | ✔ | |
-| CLIGHTD | u | Module' state | ✔ | |
-| INTERFACE | u | Module' state | ✔ | |
-
-Where possible modules' states are:
-* 0 -> IDLE (not yet started)
-* 1 -> STARTED_DISABLED (module disabled by conf/cmdline arguments)
-* 2 -> DISABLED (module that got disabled at runtime)
-* 3 -> RUNNING (module is running)
-* 4 -> DESTROYED (module has been destroyed)
-
-Note that IDLE modules become either RUNNING or DISABLED.  
-But DISABLED modules gets immediately DESTROYED.  
-Thus, most of the time, you will only see RUNNING and DESTROYED states.
