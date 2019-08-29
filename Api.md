@@ -22,17 +22,20 @@ It has three main object paths:
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
 | Version | s | Clight version | | ✔ |
+| ClightdVersion | s | Clightd found version | | ✔ |
 | Sunrise | t | Next sunrise time in seconds since epoch | ✔ | |
 | Sunset | t | Next sunset time in seconds since epoch | ✔ | |
 | Time | i | Current daytime:<ul><li>0 -> Day</li><li>1 -> Night</li></ul> | ✔ | |
 | InEvent| b | Whether clight is inside an event | ✔ | |
-| DisplayState | i | Current display state: <ul><li>0 -> ON</li><li>1 -> DIMMED</li><li>2 -> OFF (DPMS)</li></ul> | ✔ | |
-| PmState | i | Current pm state: <ul><li>0 -> OFF</li><li>1 -> INHIBITED by freedesktop</li><li>2 -> INHIBITED by cligh api</li></ul> | ✔ | |
-| CurrentBlPct | d | Current backlight percentage | ✔ | |
-| CurrentKbdPct | d | Current keyboard backlight percentage | ✔ | |
-| CurrentAmbientBr | d | Latest ambient brightness | ✔ | |
-| CurrentTemp | i | Current screen temperature | ✔ | |
+| DisplayState | i | Current display state: <ul><li>0 -> ON</li><li>1 -> DIMMED</li><li>2 -> OFF (DPMS)</li><li>3 -> DIMMED and OFF</li></ul> | ✔ | |
+| AcState | i | Current AC state: <ul><li>0 -> ON_AC</li><li>1 -> ON_BATTERY</li></ul> | ✔ | |
+| Inhibited | b | Whether clight is currently inhibited | ✔ | |
+| BlPct | d | Current backlight percentage | ✔ | |
+| KbdPct | d | Current keyboard backlight percentage | ✔ | |
+| AmbientBr | d | Latest ambient brightness | ✔ | |
+| Temp | i | Current screen temperature | ✔ | |
 | Location | (dd) | Current user location as seen by Clight | ✔ | |
+| ScreenComp | d | Current screen-emitted brightness compensation value | ✔ | |
 
 ## /org/clight/clight/Conf
 
