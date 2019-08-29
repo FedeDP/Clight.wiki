@@ -8,6 +8,7 @@ This means that these features are all enabled by default:
 * GAMMA: to change screen temperature based on current time of day
 * DIMMER: to dim screen after a certain idle time
 * DPMS: to switch off screen after a certain idle time
+* SCREEN: to compute screen-emitted brightness and compensate for it. Enabled by default only on AC
 
 | Module | Xorg | Wayland | TTY |
 |-|:-:|-|:-:|
@@ -15,5 +16,6 @@ This means that these features are all enabled by default:
 | DIMMER | ✔ | ✔ | ✔ |
 | GAMMA | ✔ | | |
 | DPMS | ✔ | | ✔ |
+| SCREEN | ✔ | | |
 
 **All these features can be turned off through cmdline and config file options.**
