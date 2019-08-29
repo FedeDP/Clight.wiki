@@ -64,7 +64,7 @@ static void receive(const msg_t *msg, const void *userdata) {
 ```
 As you can see, some macros where intentionally developed to make is as simple as possible to develop custom modules. 
 
-The second skeleton provide another highly requested feature: setting a certain backlight level and paused backlight autocalibration when Clight gets inhibited (eg: when starting to watch a movie):  
+The second skeleton provide another highly requested feature: setting a certain backlight level and pause backlight autocalibration when Clight gets inhibited (eg: when starting to watch a movie):  
 ```
 #include <clight/public.h>
 
