@@ -12,3 +12,4 @@ Welcome to the Clight wiki!
     * [/org/clight/clight/Conf/Timeouts](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconftimeouts)
 7. [Geoclue2](https://github.com/FedeDP/Clight/wiki/Geoclue2)
 8. [DE Integrations](https://github.com/FedeDP/Clight/wiki/DE-Integration)
+9. [Custom Modules](https://github.com/FedeDP/Clight/wiki/Custom-Modules)
