@@ -17,8 +17,9 @@ Note that a bash autocompletion script is installed together with clight.
 Clight makes use of Gnu Scientific Library to compute best-fit around data points as read by clight.conf file.  
 Default values on AC are [ 0.0, 0.15, 0.29, 0.45, 0.61, 0.74, 0.81, 0.88, 0.93, 0.97, 1.0 ]; indexes (from 0 to 10 included) are our X axys (ambient brightness), while values are Y axys (screen backlight).  
 For example, with default values, at 0.5 ambient brightness (6th value in this array) clight will set a 74% of max backlight level.  
-By customizing these values, you can adapt screen backlight curve to meet your needs. Note that values must be between 0.0 and 1.0 obviously.  
+By customizing these values, you can adapt screen backlight curve to suit your needs. Note that values must be between 0.0 and 1.0 obviously.  
 Clight supports different curves on different ac states. In fact, by default on BATT points are different from above. See config file for more info.  
+Since Clight 4.0, you can even specify up to 50 points for linear regression; this is useful for much more granular control.
 
 ## Gamma support info
 *Gamma support is only available on X. Sadly on wayland there is still no standard way to achieve gamma correction. Let's wait with fingers crossed.*  
