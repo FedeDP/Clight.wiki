@@ -50,15 +50,23 @@ It has three main object paths:
 ### Read-only Bus Properties
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
-| Location | (dd) | User-fixed location, as read by conf file | | ✔ |
-| Sunrise | s | User-fixed sunrise time, as read by conf file | | ✔ |
-| Sunset | s | User-fixed sunset time, as read by conf file | | ✔ |
+| NoBacklight | b | Whether BACKLIGHT tool is enabled | | ✔ |
+| NoGamma | b | Whether GAMMA tool is enabled | | ✔ |
+| NoDimmer | b | Whether DIMMER tool is enabled | | ✔ |
+| NoDpms | b | Whether DPMS tool is enabled | | ✔ |
+| NoScreen | b | Whether SCREEN tool is enabled | | ✔ |
+| ScreenSamples | i | Bucket size for SCREEN snapshots | | ✔ |
 
 ### Bus Properties
 
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
-| NoAutoCalib | b | Whether auto calibration is disabled | | |
+| ScreenContrib | d | Screen-emitted brightness contribution to ambient brightness | | |
+| Sunrise | s | User-fixed sunrise time, as read by conf file | | |
+| Sunset | s | User-fixed sunset time, as read by conf file | | |
+| Location | (dd) | User-fixed location, as read by conf file | | |
+| NoAutoCalib | b | Whether inhibition will pause auto calibration | | |
+| InhibitAutoCalib | b | Whether auto calibration is disabled | | |
 | NoKbdCalib | b | Whether keyboard backlight calibration is disabled | | |
 | AmbientGamma | b | Whether ambient-brightness gamma is enabled | | |
 | NoSmoothBacklight | b | Whether backlight transitions are smooth | | |
