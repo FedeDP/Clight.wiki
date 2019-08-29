@@ -27,6 +27,13 @@ In the end, they can only interact with other modules through PubSub interface a
 Clight will install its public API in ${CMAKE_INSTALL_INCLUDEDIR}/clight/public.h (normally /usr/include/clight/public.h).  
 Note that, while I'll strongly try to avoid any API break, this API should be considered as unstable, and may change in the future.
 
+## Build
+
+Custom modules must be built as shared objects with Position Independent Code:  
+`gcc -shared -fPIC myMod.c -o myMod -Wno-unused`  
+
+And placed in either System-wide or User-local clight modules folder.
+
 ## Examples
 
 A couple of skeletons modules are provided too, to be either customized or used right away. You can find them in $CMAKE_INSTALL_FULL_DATADIR/clight/*.skel.  
