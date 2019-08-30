@@ -15,7 +15,7 @@ It has three main object paths:
 | Inhibit | b | <ul><li>Whether to inhibit dimmer module(true) or not(false)</li></ul> | | |
 
 * `Calibrate` will trigger a new webcam capture
-* `Inhibit` will inhibit DIMMER module. Useful where "org.freedesktop.PowerManagement.Inhibit" API is not supported.
+* `Inhibit` will inhibit DIMMER module. Useful where "org.freedesktop.ScreenSaver" API is not available.
 
 ### Read-only Bus Properties
 
