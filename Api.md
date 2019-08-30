@@ -25,7 +25,7 @@ It has three main object paths:
 | ClightdVersion | s | Clightd found version | | ✔ |
 | Sunrise | t | Next sunrise time in seconds since epoch | ✔ | |
 | Sunset | t | Next sunset time in seconds since epoch | ✔ | |
-| Time | i | Current daytime:<ul><li>0 -> Day</li><li>1 -> Night</li></ul> | ✔ | |
+| DayTime | i | Current daytime:<ul><li>0 -> Day</li><li>1 -> Night</li></ul> | ✔ | |
 | InEvent| b | Whether clight is inside an event | ✔ | |
 | DisplayState | i | Current display state: <ul><li>0 -> ON</li><li>1 -> DIMMED</li><li>2 -> OFF (DPMS)</li><li>3 -> DIMMED and OFF</li></ul> | ✔ | |
 | AcState | i | Current AC state: <ul><li>0 -> ON_AC</li><li>1 -> ON_BATTERY</li></ul> | ✔ | |
