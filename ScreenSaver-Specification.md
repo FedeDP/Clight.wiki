@@ -10,9 +10,9 @@ Consequently it is used by eg: chrome while listening to music, your torrent app
 Sadly, ScreenSaver spec does not have an _Inhibited_ signal, thus Clight cannot know whether an inhibition has been requested to eg: your DE power manager.  
 Consequently Clight has to provide the API implementation itself.   
 It works like this:  
-* A program (Clight) creates a well known bus interface (org.freedesktop.ScreenSaver)
-* Other programs call org.freedesktop.ScreenSaver.Inhibit/UnInhibit when needed
-* Clight receives the request and paused its dimmer/dpms tools
+1. A program (Clight) creates a well known bus interface (org.freedesktop.ScreenSaver)
+2. Other programs call org.freedesktop.ScreenSaver.Inhibit/UnInhibit when needed
+3. Clight receives the request and paused its dimmer/dpms tools
 
 But you cannot have multiple programs offering same bus name in dbus; therefore first program that will request org.freedesktop.ScreenSaver bus name will take its ownership.  
 This means that in major DEs ScreenSaver API will probably be provided by their power manager, instead of Clight.  
