@@ -16,12 +16,12 @@ old_time = -1; # 0 -> day, 1 -> night
 
 def handle_time_change(*args):
     global old_time
-    if 'Time' in args[1] and old_time != args[1]['Time']:
-        if args[1]['Time'] == 1:
+    if 'DayTime' in args[1] and old_time != args[1]['DayTime']:
+        if args[1]['DayTime'] == 1:
             subprocess.Popen(["lookandfeeltool", "-a", "org.kde.breezedark.desktop"])
-        elif args[1]['Time'] == 0:
+        elif args[1]['DayTime'] == 0:
             subprocess.Popen(["lookandfeeltool", "-a", "org.kde.breeze.desktop"])
-        old_time = args[1]['Time']
+        old_time = args[1]['DayTime']
 
 DBusGMainLoop(set_as_default=True)
 bus = dbus.SessionBus()
@@ -48,8 +48,8 @@ old_time = -1; # 0 -> day, 1 -> night
 
 def handle_time_change(*args):
     global old_time
-    if 'Time' in args[1] and old_time != args[1]['Time']:
-        if args[1]['Time'] == 1:
+    if 'DayTime' in args[1] and old_time != args[1]['DayTime']:
+        if args[1]['DayTime'] == 1:
 			# Applications
 			subprocess.Popen(["gsettings set org.gnome.desktop.interface gtk-theme", "Matcha-dark-sea"])
 			# Cursor
@@ -58,7 +58,7 @@ def handle_time_change(*args):
 			subprocess.Popen(["gsettings set org.gnome.desktop.interface icon-theme", "Papirus-Dark-Maia"])
 			# Shell
 			subprocess.Popen(["gsettings set org.gnome.shell.extensions.user-theme name", "Matcha-dark-sea"])
-        elif args[1]['Time'] == 0:
+        elif args[1]['DayTime'] == 0:
 			# Applications
 			subprocess.Popen(["gsettings set org.gnome.desktop.interface gtk-theme", "Matcha-sea"])
 			# Cursor
@@ -67,7 +67,7 @@ def handle_time_change(*args):
 			subprocess.Popen(["gsettings set org.gnome.desktop.interface icon-theme", "Papirus-Maia"])
 			# Shell
 			subprocess.Popen(["gsettings set org.gnome.shell.extensions.user-theme name", "Matcha-sea"])
-        old_time = args[1]['Time']
+        old_time = args[1]['DayTime']
 
 DBusGMainLoop(set_as_default=True)
 bus = dbus.SessionBus()
@@ -94,8 +94,8 @@ old_time = -1; # 0 -> day, 1 -> night
 
 def handle_time_change(*args):
     global old_time
-    if 'Time' in args[1] and old_time != args[1]['Time']:
-        if args[1]['Time'] == 1:
+    if 'DayTime' in args[1] and old_time != args[1]['DayTime']:
+        if args[1]['DayTime'] == 1:
 			# Window borders
 			subprocess.Popen(["gsettings set org.cinnamon.desktop.wm.preferences theme", "Matcha-dark-sea"])
 			# Icons
@@ -106,7 +106,7 @@ def handle_time_change(*args):
 			subprocess.Popen(["gsettings set org.cinnamon.desktop.interface cursor-theme", "xcursor-breeze-snow"])
 			# Desktop
 			subprocess.Popen(["gsettings set org.cinnamon.theme name", "Matcha-dark-sea"])
-        elif args[1]['Time'] == 0:
+        elif args[1]['DayTime'] == 0:
 			# Window borders
 			subprocess.Popen(["gsettings set org.cinnamon.desktop.wm.preferences theme", "Matcha-sea"])
 			# Icons
@@ -117,7 +117,7 @@ def handle_time_change(*args):
 			subprocess.Popen(["gsettings set org.cinnamon.desktop.interface cursor-theme", "xcursor-breeze"])
 			# Desktop
 			subprocess.Popen(["gsettings set org.cinnamon.theme name", "Matcha-sea"])
-        old_time = args[1]['Time']
+        old_time = args[1]['DayTime']
 
 DBusGMainLoop(set_as_default=True)
 bus = dbus.SessionBus()
