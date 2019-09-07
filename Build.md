@@ -23,7 +23,7 @@
 * libpopt
 * gsl
 * libconfig
-* [clightd](https://github.com/FedeDP/Clightd) >= 2.0
+* [clightd](https://github.com/FedeDP/Clightd) >= 4.0
 
 ### Optional runtime deps:
 * Geoclue2 to automatically retrieve user location (no geoclue and no user position specified will disable GAMMA support)
