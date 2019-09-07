@@ -9,7 +9,7 @@
 * libpopt (popt.h)
 * gsl (gsl/gsl_multifit.h, gsl/gsl_statistics_double.h)
 * libconfig (libconfig.h)
-* libmodule >= 5.0.0
+* [libmodule](https://github.com/FedeDP/libmodule) >= 5.0.0
 * gcc or clang
 * cmake >= 3.5
 * pkg-config
