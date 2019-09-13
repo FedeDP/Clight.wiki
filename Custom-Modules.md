@@ -38,7 +38,10 @@ And placed in either System-wide or User-local clight modules folder.
 
 A couple of skeletons modules are provided too, to be either customized or used right away. You can find them in $CMAKE_INSTALL_FULL_DATADIR/clight/*.skel.  
 
-I will list them here; they implement a couple of highly requested behaviours.  
+I will list them here; they implement some highly requested behaviours.  
+
+### Night DE theme
+
 The first, very simple custom module, adds support for changing your DE theme on daytime updates (eg: dark theme on NIGHT and normal theme during the DAY).  
 It is pretty straightforward:  
 ```
@@ -70,6 +73,8 @@ static void receive(const msg_t *msg, const void *userdata) {
 }
 ```
 As you can see, some macros where intentionally developed to make developing custom modules as simple as possible. 
+
+### Inhibit Backlight
 
 The second skeleton provides another highly requested feature: setting a certain backlight level and pause backlight autocalibration when Clight gets inhibited (eg: when starting to watch a movie):  
 ```
