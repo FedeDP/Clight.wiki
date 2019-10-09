@@ -16,4 +16,6 @@ It works like this:
 
 But you cannot have multiple programs offering same bus name in dbus; therefore first program that will request org.freedesktop.ScreenSaver bus name will take its ownership.  
 This means that in major DEs ScreenSaver API will probably be provided by their power manager, instead of Clight.  
-In this case Clight starts monitoring dbus for org.freedesktop.ScreenSaver requests (same as `busctl --user monitor org.freedesktop.ScreenSaver`), and acts accordingly, as if these requests were made directly to it.
+In this case Clight starts monitoring dbus for org.freedesktop.ScreenSaver requests (same as `busctl --user monitor org.freedesktop.ScreenSaver`), and acts accordingly, as if these requests were made directly to it.  
+
+Finally, note that Clight implements { _Inhibit, UnInhibit, GetActive, SimulateUserActivity_ } methods.
