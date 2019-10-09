@@ -16,8 +16,4 @@ It works like this:
 
 But you cannot have multiple programs offering same bus name in dbus; therefore first program that will request org.freedesktop.ScreenSaver bus name will take its ownership.  
 This means that in major DEs ScreenSaver API will probably be provided by their power manager, instead of Clight.  
-In this case you are out of luck, and you'll have to manually inhibit Clight through its desktop file or its bus interface.  
-
-Unfortunately this is actually the best solution possible.  
-This may be a good use case for a [DE integration](https://github.com/FedeDP/Clight/wiki/DE-Integration) that uses MPRIS interface to automatically inhibit Clight when a new MPRIS client is requesting a play.  
-If anyone creates such a script, please let me know and i will surely add it to the wiki!
+In this case Clight starts monitoring dbus for org.freedesktop.ScreenSaver requests (same as `busctl --user monitor org.freedesktop.ScreenSaver`), and acts accordingly, as if these requests were made directly to it.
