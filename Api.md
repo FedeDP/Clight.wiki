@@ -120,3 +120,14 @@ Note that it is internally redirected to org.freedesktop.ScreenSaver.Inhibit met
 | BattScreen | i | Timeout for SCREEN tool on BATT | | |
 
 * When a timeout property is written, its value will immediately be used.
+
+## /org/freedesktop/ScreenSaver
+
+### Bus Methods
+
+| Method | IN | IN values | OUT | OUT values |
+|-|:-:|-|:-:|-|
+| Inhibit | ss | <ul><li>Application name</li><li>Reason for inhibition</li></ul> | u | A new inhibition cookie |
+| UnInhibit | u | <ul><li>Inhibition cookie</li></ul> | | |
+| SimulateUserActivity | | | | |
+| GetActive | | | b | Whether inhibition is active or not |
