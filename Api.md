@@ -5,6 +5,9 @@ It has three main object paths:
 * [/org/clight/clight/Conf](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconf)
 * [/org/clight/clight/Conf/Timeouts](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconftimeouts)
 
+Moreover, Clight offers [freedesktop Screensaver](https://github.com/FedeDP/Clight/wiki/ScreenSaver-Specification) API too:
+* [/org/freedesktop/ScreenSaver](https://github.com/FedeDP/Clight/wiki/Api#orgfreedesktopscreensaver)
+
 ## /org/clight/clight
 
 ### Bus Methods
