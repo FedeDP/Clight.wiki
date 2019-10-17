@@ -18,7 +18,8 @@ It has three main object paths:
 
 
 * `Calibrate` will trigger a new webcam capture
-* `Inhibit` will inhibit DIMMER module. Useful where "org.freedesktop.ScreenSaver" API is not available.
+* `Inhibit` will inhibit DIMMER and DPMS modules. Useful where "org.freedesktop.ScreenSaver" API is not available.  
+Note that it is internally redirected to org.freedesktop.ScreenSaver.Inhibit method, thus behaviour is the same.
 
 ### Read-only Bus Properties
 
