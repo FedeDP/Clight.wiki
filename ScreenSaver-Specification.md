@@ -18,7 +18,7 @@ But you cannot have multiple programs offering same bus name in dbus; therefore 
 This means that in major DEs ScreenSaver API will probably be provided by their power manager, instead of Clight.  
 In this case Clight starts monitoring dbus for org.freedesktop.ScreenSaver requests (same as `busctl --user monitor org.freedesktop.ScreenSaver`), and acts accordingly, as if these requests were made directly to it.  
 
-Finally, note that Clight implements { _Inhibit, UnInhibit, GetActive, SimulateUserActivity_ } methods.  
+Finally, note that Clight implements { _Inhibit, UnInhibit, GetActive, SimulateUserActivity_ } methods, as it can be seen in its [API wiki page](https://github.com/FedeDP/Clight/wiki/Api#orgfreedesktopscreensaver). 
 
 ## Chromium/Chrome notes
 Sadly it seems like chromium defaults to avoid inhibition for unknown Desktop Environment, as you can see [here](https://github.com/chromium/chromium/blob/3d20e20f2efed870510c5482b60ad71b80f2cc61/services/device/wake_lock/power_save_blocker/power_save_blocker_x11.cc#L441).
