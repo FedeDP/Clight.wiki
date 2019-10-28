@@ -10,3 +10,6 @@ Moreover, a desktop file to take a fast screen backlight recalibration, useful t
 
 **Remember to enable Clightd systemd unit!**  
 `sudo systemctl enable clightd.service`
+
+Clight offers a clean log file, placed in $XDG_DATA_HOME/clight/.clight.log (defaults to $HOME/.local/share/clight/).    
+For any issue, please enable verbose logging and share your log file after a clight run!
