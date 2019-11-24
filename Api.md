@@ -82,7 +82,7 @@ Note that it is internally redirected to org.freedesktop.ScreenSaver.Inhibit met
 | NoSmoothGamma | b | Whether gamma transitions are smooth | | |
 | NumCaptures | i | Number of captures to be taken | | |
 | SensorName | s | Sensor to be used | | |
-| SensorSettings | s | Sensor settings to be used | | |
+| SensorSettings | s | Sensor settings to be used for camera captures | | |
 | BacklightSyspath | s | Backlight syspath of internal laptop's monitor | | |
 | EventDuration | i | Duration of an event | | |
 | DimmerPct | d | Dimmed state backlight level in pct | | |
