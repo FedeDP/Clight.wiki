@@ -78,17 +78,30 @@ That's it.
 
 As both Clight and [Clightd](https://github.com/FedeDP/Clightd) depend upon [libmodule](https://github.com/FedeDP/libmodule), and Clightd depends upon [ddcutil](https://github.com/rockowitz/ddcutil) too, user [brianread108](https://github.com/brianread108) developed a tiny build script that automatically manages all dependencies:
 
-**Please note that it installs everything from devel versions.**
-
 ```
 #!/bin/sh
 
 echo "Building Clight and its dependencies..."
+
+###########################################################
+# To build from latest release instead of -devel version, #
+# Comment out following lines and uncomment the next ones #
+###########################################################
 echo "* Getting Sources from git "
 git clone https://github.com/FedeDP/Clight.git
 git clone https://github.com/FedeDP/Clightd.git
 git clone https://github.com/FedeDP/libmodule.git
 git clone https://github.com/rockowitz/ddcutil.git
+
+###########################################################
+# To build from latest release, uncomment following lines #
+# If needed, update tag name                              #
+###########################################################
+# echo "* Getting Sources from latest tags "
+# git clone -b '4.0' --single-branch --depth 1 https://github.com/FedeDP/Clight.git
+# git clone -b '4.0' --single-branch --depth 1 https://github.com/FedeDP/Clightd.git
+# git clone -b '5.0.0' --single-branch --depth 1 https://github.com/FedeDP/libmodule.git
+# git clone -b 'v0.9.7' --single-branch --depth 1 https://github.com/rockowitz/ddcutil.git
 
 cd ddcutil
 echo "* Building ddcutil"
