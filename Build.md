@@ -76,7 +76,7 @@ That's it.
 
 ## Dealing with dependencies
 
-As both Clight and [Clightd](https://github.com/FedeDP/Clightd) depend upon [libmodule](https://github.com/FedeDP/libmodule), and Clightd depends upon [ddcutil](https://github.com/rockowitz/ddcutil) too, , user [brianread108](https://github.com/brianread108) developed a tiny build script that automatically manages all dependencies:
+As both Clight and [Clightd](https://github.com/FedeDP/Clightd) depend upon [libmodule](https://github.com/FedeDP/libmodule), and Clightd depends upon [ddcutil](https://github.com/rockowitz/ddcutil) too, user [brianread108](https://github.com/brianread108) developed a tiny build script that automatically manages all dependencies:
 
 **Please note that it installs everything from devel versions.**
 
