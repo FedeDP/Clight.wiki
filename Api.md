@@ -72,8 +72,8 @@ Note that it is internally redirected to org.freedesktop.ScreenSaver.Inhibit met
 | Sunrise | s | User-fixed sunrise time, as read by conf file | | |
 | Sunset | s | User-fixed sunset time, as read by conf file | | |
 | Location | (dd) | User-fixed location, as read by conf file | | |
-| NoAutoCalib | b | Whether inhibition will pause auto calibration | | |
-| InhibitAutoCalib | b | Whether auto calibration is disabled | | |
+| InhibitAutoCalib | b | Whether inhibition will pause auto calibration | | |
+| NoAutoCalib | b | Whether auto calibration is disabled | | |
 | NoKbdCalib | b | Whether keyboard backlight calibration is disabled | | |
 | AmbientGamma | b | Whether ambient-brightness gamma is enabled | | |
 | NoSmoothBacklight | b | Whether backlight transitions are smooth | | |
