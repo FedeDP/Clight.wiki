@@ -36,6 +36,7 @@ Note that it is internally redirected to org.freedesktop.ScreenSaver.Inhibit met
 | InEvent| b | Whether clight is inside an event | ✔ | |
 | DisplayState | i | Current display state: <ul><li>0 -> ON</li><li>1 -> DIMMED</li><li>2 -> OFF (DPMS)</li><li>3 -> DIMMED and OFF</li></ul> | ✔ | |
 | AcState | i | Current AC state: <ul><li>0 -> ON_AC</li><li>1 -> ON_BATTERY</li></ul> | ✔ | |
+| LidState | i | Current lid state: <ul><li>0 -> OPEN</li><li>1 -> CLOSED</li><li>2 -> DOCKED</li></ul> | ✔ | |
 | Inhibited | b | Whether clight is currently inhibited | ✔ | |
 | BlPct | d | Current backlight percentage | ✔ | |
 | KbdPct | d | Current keyboard backlight percentage | ✔ | |
