@@ -5,6 +5,7 @@ This way, it does not matter modules' init calls sorting; moreover, each module 
 By default Clight enables all its functions, fallbacking to disable them where they are not supported.
 This means that these features are all enabled by default:  
 * BRIGHTNESS: to make webcam captures and change screen backlight level to match ambient brightness
+* KEYBOARD: to manage keyboard backlight based on ambient brightess
 * GAMMA: to change screen temperature based on current time of day
 * DIMMER: to dim screen after a certain idle time
 * DPMS: to switch off screen after a certain idle time
@@ -13,6 +14,7 @@ This means that these features are all enabled by default:
 | Module | Xorg | Wayland | TTY |
 |-|:-:|-|:-:|
 | BRIGHTNESS | ✔ | ✔ | ✔ |
+| KEYBOARD | ✔ | ✔ | ✔ |
 | DIMMER | ✔ | ✔ | ✔ |
 | GAMMA | ✔ | | |
 | DPMS | ✔ | | ✔ |
