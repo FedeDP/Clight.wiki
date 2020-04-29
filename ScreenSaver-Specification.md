@@ -27,6 +27,6 @@ Moreover on Gnome, Pantheon, Unity and Cinnamon `org.gnome.SessionManager` inter
 This means that for Clight inhibition to work in all those environments (both WMs and Gnome-related), you should force chromium to use freedesktop API, by starting it with:
 `XDG_CURRENT_DESKTOP=XFCE chromium`
 
-An issue has been [opened](https://bugs.chromium.org/p/chromium/issues/detail?id=1013812) on chromium to default to org.freedesktop.ScreenSaver on unknown environments; **the fix will be probably available starting with version 80.**
+An issue has been [opened](https://bugs.chromium.org/p/chromium/issues/detail?id=1013812) on chromium to default to org.freedesktop.ScreenSaver on unknown environments; **the fix is available since version 80.**
 
 Thanks to @mindrunner for its time spent testing, finding a solution and opening chromium issue for his i3 setup!
