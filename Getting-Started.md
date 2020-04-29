@@ -39,6 +39,7 @@ Location received will be then cached when clight exit. This way, if no internet
 * [org.freedesktop.ScreenSaver](https://people.freedesktop.org/~hadess/idle-inhibition-spec/re01.html) interface support. Thus, when for example watching a youtube video from chromium, DIMMER and DPMS will be inibited.
 * Nice [dbus interface](https://github.com/FedeDP/Clight/wiki/Api)
 * Ships an autocompletion script for bash
+* It support [custom modules](https://github.com/FedeDP/Clight/wiki/Custom-Modules), runtime loaded
 
 ## Will it eat my battery?
 No, it won't. Clight aims to be very power friendly. In fact, thanks to I/O multiplexing, it uses CPU only when needed.  
