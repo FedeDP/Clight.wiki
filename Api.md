@@ -3,12 +3,13 @@ Clight offers a very nice and clean Bus API; this should make quite simple to bu
 It has three main object paths: 
 * [/org/clight/clight](https://github.com/FedeDP/Clight/wiki/Api#orgclightclight)
 * [/org/clight/clight/Conf](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconf)
-* [/org/clight/clight/Conf/Timeouts](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconftimeouts)
 
 Moreover, Clight offers [freedesktop Screensaver](https://github.com/FedeDP/Clight/wiki/ScreenSaver-Specification) API too:
 * [/org/freedesktop/ScreenSaver](https://github.com/FedeDP/Clight/wiki/Api#orgfreedesktopscreensaver)
 
 ## /org/clight/clight
+
+This interface exposes Clight internal state, as read-only properties that emit changes.
 
 ### Bus Methods
 
@@ -47,6 +48,9 @@ Note that it is internally redirected to org.freedesktop.ScreenSaver.Inhibit met
 
 ## /org/clight/clight/Conf
 
+This interface allows to check and update various configuration values; when a property is changed, its value will immediately be used by Clight.  
+There are sub-paths for each Clight module.
+
 ### Bus Methods
 
 | Method | IN | IN values | OUT | OUT values |
@@ -55,76 +59,144 @@ Note that it is internally redirected to org.freedesktop.ScreenSaver.Inhibit met
 
 * `Store` will dump current configuration to user conf.
 
-### Read-only Bus Properties
+### Bus Properties
+
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
-| NoBacklight | b | Whether BACKLIGHT tool is enabled | | ✔ |
-| NoGamma | b | Whether GAMMA tool is enabled | | ✔ |
-| NoDimmer | b | Whether DIMMER tool is enabled | | ✔ |
-| NoDpms | b | Whether DPMS tool is enabled | | ✔ |
-| NoScreen | b | Whether SCREEN tool is enabled | | ✔ |
-| ScreenSamples | i | Bucket size for SCREEN snapshots | | ✔ |
+| Verbose | b | Whether verbose logging is enabled | | |
+| InhibitDocked | b | Whether docked state should inhibit DIMMER and DPMS | | |
+
+## /org/clight/clight/Conf/Backlight
+
+### Read-only Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| Disabled | b | Whether BACKLIGHT tool is disabled | | ✔ |
+
+### Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| NoAutoCalib | b | Whether auto calibration is disabled | | |
+| InhibitOnLidClosed | b | Whether to inhibit autocalibration when laptop lid is closed | | |
+| BacklightSyspath | s | Backlight syspath of internal laptop's monitor | | |
+| NoSmooth | b | Whether backlight transitions are smooth | | |
+| TransStep | d | Backlight step of each transition, in pct | | |
+| TransDuration | i | Backlight duration of each step's transition | | |
+| ShutterThreshold | d | Shuttered capture threshold | | | 
+| AcDayTimeout | i | Timeout between captures during the day on AC | | |
+| AcNightTimeout | i | Timeout between captures during the night on AC | | |
+| AcEventTimeout | i | Timeout between captures during an event on AC | | |
+| BattDayTimeout | i | Timeout between captures during the day on BATT | | |
+| BattNightTimeout | i | Timeout between captures during the night on BATT | | |
+| BattEventTimeout | i | Timeout between captures during an event on BATT | | |
+
+## /org/clight/clight/Conf/Sensor
+
+### Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| Device | s | Sensor to be used | | |
+| Settings | s | Sensor settings to be used for camera captures | | |
+| AcCaptures | i | Number of captures to be taken on AC | | |
+| BattCaptures | i | Number of captures to be taken on BATT | | |
+| AcPoints | ad | Ambient brightness to backlight level curve points on AC | | |
+| BattPoints | ad | Ambient brightness to backlight level curve points on BATT | | |
+
+## /org/clight/clight/Conf/Keyboard
+
+### Read-only Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| Disabled | b | Whether KEYBOARD tool is disabled | | ✔ |
+
+### Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| Dim | b | Whether keyboard should be dimmed on user inactivity (following DIMMER/DPMS modules) | | |
+| AmbBrThresh | d | Ambient brightness threshold above which keyboard backlight is switched off | | |
+
+## /org/clight/clight/Conf/Gamma
+
+### Read-only Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| Disabled | b | Whether GAMMA tool is disabled | | ✔ |
+
+### Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| Sunrise | s | User-fixed sunrise time, as read by conf file | | |
+| Sunset | s | User-fixed sunset time, as read by conf file | | |
+| Location | (dd) | User-fixed location, as read by conf file | | |
+| AmbientGamma | b | Whether ambient-brightness gamma is enabled | | |
+| NoSmooth | b | Whether gamma transitions are smooth | | |
+| EventDuration | i | Duration of an event | | |
+| TransStep | i | Gamma step of each transition | | |
+| TransDuration | i | Gamma duration of each step's transition | | |
+| DayTemp | i | Daily screen temperature | | |
+| NightTemp | i | Night screen temperature | | |
+| LongTransition | b | Whether redshift-like gamma transition is enabled | | |
+
+## /org/clight/clight/Conf/Dimmer
+
+### Read-only Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| Disabled | b | Whether DIMMER tool is disabled | | ✔ |
+
+### Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| NoSmoothEnter | b | Whether dimmer entering transitions are smooth | | |
+| NoSmoothExit | b | Whether dimmer leaving transitions are smooth | | |
+| DimmedPct | d | Dimmed state backlight level in pct | | |
+| TransStepEnter | d | Dimmer step of each transition, in pct, while dimming | | |
+| TransStepExit | d | Dimmer step of each transition, in pct, while undimming | | |
+| TransDurationEnter | i | Dimmer duration of each step's transition, while dimming | | |
+| TransDurationExit | i | Dimmer duration of each step's transition, while undimming | | |
+| AcTimeout | i | Timeout for DIMMER tool on AC | | |
+| BattTimeout | i | Timeout for DIMMER tool on BATT | | |
+
+## /org/clight/clight/Conf/Dpms
+
+### Read-only Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| Disabled | b | Whether DPMS tool is disabled | | ✔ |
+
+### Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| AcTimeout | i | Timeout for DPMS tool on AC | | |
+| BattTimeout | i | Timeout for DPMS tool on BATT | | |
+
+## /org/clight/clight/Conf/Screen
+
+### Read-only Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| Disabled | b | Whether SCREEN tool is disabled | | ✔ |
+| NumSamples | i | Bucket size for SCREEN snapshots | | ✔ |
 
 ### Bus Properties
 
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
 | ScreenContrib | d | Screen-emitted brightness contribution to ambient brightness | | |
-| Sunrise | s | User-fixed sunrise time, as read by conf file | | |
-| Sunset | s | User-fixed sunset time, as read by conf file | | |
-| Location | (dd) | User-fixed location, as read by conf file | | |
-| InhibitAutoCalib | b | Whether inhibition will pause auto calibration | | |
-| NoAutoCalib | b | Whether auto calibration is disabled | | |
-| NoKbdCalib | b | Whether keyboard backlight calibration is disabled | | |
-| AmbientGamma | b | Whether ambient-brightness gamma is enabled | | |
-| NoSmoothBacklight | b | Whether backlight transitions are smooth | | |
-| NoSmoothDimmerEnter | b | Whether dimmer entering transitions are smooth | | |
-| NoSmoothDimmerExit | b | Whether dimmer leaving transitions are smooth | | |
-| NoSmoothGamma | b | Whether gamma transitions are smooth | | |
-| NumCaptures | i | Number of captures to be taken | | |
-| SensorName | s | Sensor to be used | | |
-| SensorSettings | s | Sensor settings to be used for camera captures | | |
-| BacklightSyspath | s | Backlight syspath of internal laptop's monitor | | |
-| EventDuration | i | Duration of an event | | |
-| DimmerPct | d | Dimmed state backlight level in pct | | |
-| Verbose | b | Whether verbose logging is enabled | | |
-| BacklightTransStep | d | Backlight step of each transition, in pct | | |
-| DimmerTransStepEnter | d | Dimmer step of each transition, in pct, while dimming | | |
-| DimmerTransStepExit | d | Dimmer step of each transition, in pct, while undimming | | |
-| GammaTransStep | i | Gamma step of each transition | | |
-| BacklightTransDuration | i | Backlight duration of each step's transition | | |
-| GammaTransDuration | i | Gamma duration of each step's transition | | |
-| DimmerTransDurationEnter | i | Dimmer duration of each step's transition, while dimming | | |
-| DimmerTransDurationExit | i | Dimmer duration of each step's transition, while undimming | | |
-| DayTemp | i | Daily screen temperature | | |
-| NightTemp | i | Night screen temperature | | |
-| AcCurvePoints | ad | Ambient brightness to backlight level curve points on AC | | |
-| BattCurvePoints | ad | Ambient brightness to backlight level curve points on BATT | | |
-| ShutterThreshold | d | Shuttered capture threshold | | | 
-| GammaLongTransition | b | Whether redshift-like gamma transition is enabled | | | 
-
-* When a property is written, its value will immediately be used.
-
-## /org/clight/clight/Conf/Timeouts
-
-### Bus Properties
-
-| Prop | OUT | OUT values | Emits-Change | Const |
-|-|:-:|-|:-:|-|
-| AcDayCapture | i | Timeout between captures during the day on AC | | |
-| AcNightCapture | i | Timeout between captures during the night on AC | | |
-| AcEventCapture | i | Timeout between captures during an event on AC | | |
-| BattDayCapture | i | Timeout between captures during the day on BATT | | |
-| BattNightCapture | i | Timeout between captures during the night on BATT | | |
-| BattEventCapture | i | Timeout between captures during an event on BATT | | |
-| AcDimmer | i | Timeout for DIMMER tool on AC | | |
-| BattDimmer | i | Timeout for DIMMER tool on BATT | | |
-| AcDpms | i | Timeout for DPMS tool on AC | | |
-| BattDpms | i | Timeout for DPMS tool on BATT | | |
-| AcScreen | i | Timeout for SCREEN tool on AC | | |
-| BattScreen | i | Timeout for SCREEN tool on BATT | | |
-
-* When a timeout property is written, its value will immediately be used.
+| AcTimeout | i | Timeout for SCREEN tool on AC | | |
+| BattTimeout | i | Timeout for SCREEN tool on BATT | | |
 
 ## /org/freedesktop/ScreenSaver
 
