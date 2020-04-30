@@ -10,7 +10,6 @@ Welcome to the Clight wiki!
 7. [Bus API](https://github.com/FedeDP/Clight/wiki/Api)
     * [/org/clight/clight](https://github.com/FedeDP/Clight/wiki/Api#orgclightclight)
     * [/org/clight/clight/Conf](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconf)
-    * [/org/clight/clight/Conf/Timeouts](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconftimeouts)
 8. [Geoclue2](https://github.com/FedeDP/Clight/wiki/Geoclue2)
 9. [DE Integrations](https://github.com/FedeDP/Clight/wiki/DE-Integration)
 10. [Custom Modules](https://github.com/FedeDP/Clight/wiki/Custom-Modules)
