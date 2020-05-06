@@ -39,6 +39,7 @@ Note that it is internally redirected to org.freedesktop.ScreenSaver.Inhibit met
 | AcState | i | Current AC state: <ul><li>0 -> ON_AC</li><li>1 -> ON_BATTERY</li></ul> | ✔ | |
 | LidState | i | Current lid state: <ul><li>0 -> OPEN</li><li>1 -> CLOSED</li><li>2 -> DOCKED</li></ul> | ✔ | |
 | Inhibited | b | Whether clight is currently inhibited | ✔ | |
+| PmInhibited | b | Whether clight is currently inhibiting PowerManagement | ✔ | |
 | BlPct | d | Current backlight percentage | ✔ | |
 | KbdPct | d | Current keyboard backlight percentage | ✔ | |
 | AmbientBr | d | Latest ambient brightness | ✔ | |
