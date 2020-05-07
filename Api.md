@@ -17,6 +17,8 @@ This interface exposes Clight internal state, as read-only properties that emit 
 |-|:-:|-|:-:|-|
 | Calibrate | | | | |
 | Inhibit | b | <ul><li>Whether to inhibit dimmer module(true) or not(false)</li></ul> | | |
+| IncBl | d | <ul><li>Increase backlight of a certain pct</li></ul> | | |
+| DecBl | d | <ul><li>Decrease backlight of a certain pct</li></ul> | | |
 | Load | s | <ul><li>Absolute path to custom module to be loaded</li></ul> | | |
 | Unload | s | <ul><li>Absolute path to custom module to be unloaded</li></ul> | | |
 
