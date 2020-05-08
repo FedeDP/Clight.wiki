@@ -15,13 +15,12 @@ This interface exposes Clight internal state, as read-only properties that emit 
 
 | Method | IN | IN values | OUT | OUT values |
 |-|:-:|-|:-:|-|
-| Calibrate | | | | |
+| Capture | bb | <ul><li>Whether to reset BACKLIGHT capture timer</li><li>Whether to only capture without changing BACKLIGHT</li></ul> | | |
 | Inhibit | b | <ul><li>Whether to inhibit dimmer module(true) or not(false)</li></ul> | | |
 | IncBl | d | <ul><li>Increase backlight of a certain pct</li></ul> | | |
 | DecBl | d | <ul><li>Decrease backlight of a certain pct</li></ul> | | |
 | Load | s | <ul><li>Absolute path to custom module to be loaded</li></ul> | | |
 | Unload | s | <ul><li>Absolute path to custom module to be unloaded</li></ul> | | |
-
 
 * `Calibrate` will trigger a new webcam capture
 * `Inhibit` will inhibit DIMMER and DPMS modules. Useful where "org.freedesktop.ScreenSaver" API is not available.  
@@ -42,6 +41,7 @@ Note that it is internally redirected to org.freedesktop.ScreenSaver.Inhibit met
 | LidState | i | Current lid state: <ul><li>0 -> OPEN</li><li>1 -> CLOSED</li><li>2 -> DOCKED</li></ul> | ✔ | |
 | Inhibited | b | Whether clight is currently inhibited | ✔ | |
 | PmInhibited | b | Whether clight is currently inhibiting PowerManagement | ✔ | |
+| SensorAvail | b | Whether a Sensor is currently available | ✔ | |
 | BlPct | d | Current backlight percentage | ✔ | |
 | KbdPct | d | Current keyboard backlight percentage | ✔ | |
 | AmbientBr | d | Latest ambient brightness | ✔ | |
