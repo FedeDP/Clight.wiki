@@ -47,7 +47,7 @@ It is pretty straightforward:
 ```
 #include <clight/public.h>
 
-CLIGHT_MODULE("DAYTIME");
+CLIGHT_MODULE("NIGHTMODE");
 
 static void init(void) {
     /* Suscribe to daytime updates */
