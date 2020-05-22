@@ -38,7 +38,7 @@ And placed in either System-wide or User-local clight modules folder.
 
 Clight internal modules are not guaranteed to exist. Here is a short table:
 
-| Modules  | Availability                                         |
+| Modules  | Availability                                                               |
 |----------|----------------------------------------------------------------------------|
 | LOCATION | * Geoclue avialable and no fixed sunrise sunset/location specified         |
 | UPOWER   | * Upower available and on laptop device                                    |
