@@ -39,15 +39,15 @@ And placed in either System-wide or User-local clight modules folder.
 Clight internal modules are not guaranteed to exist. Here is a short table:
 
 | Modules  | Availability                                         |
-|----------|------------------------------------------------------|
-| LOCATION | * No fixed sunrise sunset/location specified         |
-| UPOWER   | * Upower available and on laptop device              |
-| DAYTIME  | * Geoclue available or fixed sunrise sunset/location |
-| INHIBIT  | * At least one between DPMS or DIMMER module enabled |
-| DISPLAY  | * At least one between DPMS or DIMMER module enabled |
-| PM       | * INHIBIT available                                  |
-| KEYBOARD | * Keyboard backlight supported                       |
-| GAMMA    | * DAYTIME available                                  |
+|----------|----------------------------------------------------------------------------|
+| LOCATION | * Geoclue avialable and no fixed sunrise sunset/location specified         |
+| UPOWER   | * Upower available and on laptop device                                    |
+| DAYTIME  | * LOCATION available or fixed sunrise sunset/location                      |
+| INHIBIT  | * At least one between DPMS or DIMMER module enabled                       |
+| DISPLAY  | * At least one between DPMS or DIMMER module enabled                       |
+| PM       | * INHIBIT available                                                        |
+| KEYBOARD | * Keyboard backlight supported                                             |
+| GAMMA    | * DAYTIME available                                                        |
 
 Moreover, conf exposed modules are only available when not disabled (plus any other specified condition in above table).
 
