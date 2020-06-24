@@ -140,6 +140,14 @@ This is somewhat more complex and offers a nice overview of all the available po
 * Requests can have mandatory fields. You can check them out in public header.
 * To publish a message, you should M_PUB() your desired message's address.
 
+### Automatic curve 
+
+User [NICHOLAS85](https://github.com/NICHOLAS85) has created a trendlog custom module, to automatically log any Clight ambient brightness together with currently user-setted backlight.  
+Then he is using the data to compute new, super-fit, backlight curves.  
+Have a look at [trendlog module](https://gist.github.com/NICHOLAS85/00dc1303abbfbd4ccb483be38366b42a)!  
+
+-------------------------------------
+
 All in all, I think this is a really great way to customize your Clight experience!  
 For any doubt, do not hesitate to contact me.  
 If you wrote a fresh new custom module, and you wish to share it with other users, feel free to open a feature request and propose it to be installed as a skeleton :)
