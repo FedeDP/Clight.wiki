@@ -68,15 +68,8 @@ There are sub-paths for each Clight module.
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
 | Verbose | b | Whether verbose logging is enabled | | |
-| InhibitDocked | b | Whether docked state should inhibit DIMMER and DPMS | | |
 
 ## /org/clight/clight/Conf/Backlight
-
-### Read-only Bus Properties
-
-| Prop | OUT | OUT values | Emits-Change | Const |
-|-|:-:|-|:-:|-|
-| Disabled | b | Whether BACKLIGHT tool is disabled | | ✔ |
 
 ### Bus Properties
 
@@ -111,12 +104,6 @@ There are sub-paths for each Clight module.
 
 ## /org/clight/clight/Conf/Keyboard
 
-### Read-only Bus Properties
-
-| Prop | OUT | OUT values | Emits-Change | Const |
-|-|:-:|-|:-:|-|
-| Disabled | b | Whether KEYBOARD tool is disabled | | ✔ |
-
 ### Bus Properties
 
 | Prop | OUT | OUT values | Emits-Change | Const |
@@ -126,11 +113,20 @@ There are sub-paths for each Clight module.
 
 ## /org/clight/clight/Conf/Gamma
 
-### Read-only Bus Properties
+### Bus Properties
 
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
-| Disabled | b | Whether GAMMA tool is disabled | | ✔ |
+| AmbientGamma | b | Whether ambient-brightness gamma is enabled | | |
+| NoSmooth | b | Whether gamma transitions are smooth | | |
+| TransStep | i | Gamma step of each transition | | |
+| TransDuration | i | Gamma duration of each step's transition | | |
+| DayTemp | i | Daily screen temperature | | |
+| NightTemp | i | Night screen temperature | | |
+| LongTransition | b | Whether redshift-like gamma transition is enabled | | |
+
+
+## /org/clight/clight/Conf/Daytime
 
 ### Bus Properties
 
@@ -139,22 +135,9 @@ There are sub-paths for each Clight module.
 | Sunrise | s | User-fixed sunrise time, as read by conf file | | |
 | Sunset | s | User-fixed sunset time, as read by conf file | | |
 | Location | (dd) | User-fixed location, as read by conf file | | |
-| AmbientGamma | b | Whether ambient-brightness gamma is enabled | | |
-| NoSmooth | b | Whether gamma transitions are smooth | | |
 | EventDuration | i | Duration of an event | | |
-| TransStep | i | Gamma step of each transition | | |
-| TransDuration | i | Gamma duration of each step's transition | | |
-| DayTemp | i | Daily screen temperature | | |
-| NightTemp | i | Night screen temperature | | |
-| LongTransition | b | Whether redshift-like gamma transition is enabled | | |
 
 ## /org/clight/clight/Conf/Dimmer
-
-### Read-only Bus Properties
-
-| Prop | OUT | OUT values | Emits-Change | Const |
-|-|:-:|-|:-:|-|
-| Disabled | b | Whether DIMMER tool is disabled | | ✔ |
 
 ### Bus Properties
 
@@ -172,12 +155,6 @@ There are sub-paths for each Clight module.
 
 ## /org/clight/clight/Conf/Dpms
 
-### Read-only Bus Properties
-
-| Prop | OUT | OUT values | Emits-Change | Const |
-|-|:-:|-|:-:|-|
-| Disabled | b | Whether DPMS tool is disabled | | ✔ |
-
 ### Bus Properties
 
 | Prop | OUT | OUT values | Emits-Change | Const |
@@ -191,7 +168,6 @@ There are sub-paths for each Clight module.
 
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
-| Disabled | b | Whether SCREEN tool is disabled | | ✔ |
 | NumSamples | i | Bucket size for SCREEN snapshots | | ✔ |
 
 ### Bus Properties
@@ -201,6 +177,15 @@ There are sub-paths for each Clight module.
 | ScreenContrib | d | Screen-emitted brightness contribution to ambient brightness | | |
 | AcTimeout | i | Timeout for SCREEN tool on AC | | |
 | BattTimeout | i | Timeout for SCREEN tool on BATT | | |
+
+## /org/clight/clight/Conf/Inhibit
+
+### Bus Properties
+
+| Prop | OUT | OUT values | Emits-Change | Const |
+|-|:-:|-|:-:|-|
+| InhibitDocked | b | Whether "docked" state triggers an inhibit on laptops | | |
+| InhibitPM | b | Whether PowerManagement gets inhibited too | | |
 
 ## /org/freedesktop/ScreenSaver
 
