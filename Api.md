@@ -22,9 +22,9 @@ This interface exposes Clight internal state, as read-only properties that emit 
 | Load | s | <ul><li>Absolute path to custom module to be loaded</li></ul> | | |
 | Unload | s | <ul><li>Absolute path to custom module to be unloaded</li></ul> | | |
 
-* `Calibrate` will trigger a new webcam capture
-* `Inhibit` will inhibit DIMMER and DPMS modules. Useful where "org.freedesktop.ScreenSaver" API is not available.  
+* `Inhibit` [true] will inhibit DIMMER and DPMS modules. Useful where "org.freedesktop.ScreenSaver" API is not available.  
 Note that it is internally redirected to org.freedesktop.ScreenSaver.Inhibit method, thus behaviour is the same.
+* `Inhibit` [false] will forcefully drop any inhibition.
 
 ### Read-only Bus Properties
 
