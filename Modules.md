@@ -16,8 +16,17 @@ This means that these features are all enabled by default:
 | BRIGHTNESS | ✔ | ✔ | ✔ |
 | KEYBOARD | ✔ | ✔ | ✔ |
 | DIMMER | ✔ | ✔ | ✔ |
-| GAMMA | ✔ | | |
-| DPMS | ✔ | | ✔ |
+| GAMMA | ✔ | ✔ | ✔ |
+| DPMS | ✔ | ✔ | ✔ |
 | SCREEN | ✔ | | |
 
+_BRIGHTNESS, KEYBOARD and DIMMER are screen-server agnostic._
+
 **All these features can be turned off through cmdline and config file options.**
+
+### Wayland support
+
+Both DPMS and GAMMA require specific wayland protocols implemented in your compositor; give a look at clightd wiki pages:
+* [GAMMA](https://github.com/FedeDP/Clightd/wiki/Gamma)
+* [DPMS](https://github.com/FedeDP/Clightd/wiki/Dpms)
+
