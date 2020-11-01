@@ -6,8 +6,8 @@ By default Clight enables all its functions, fallbacking to disable them where t
 This means that these features are all enabled by default:  
 * BRIGHTNESS: to make webcam captures and change screen backlight level to match ambient brightness
 * KEYBOARD: to manage keyboard backlight based on ambient brightess
-* GAMMA: to change screen temperature based on current time of day
 * DIMMER: to dim screen after a certain idle time
+* GAMMA: to change screen temperature based on current time of day
 * DPMS: to switch off screen after a certain idle time
 * SCREEN: to compute screen-emitted brightness and compensate for it. Enabled by default only on AC
 
