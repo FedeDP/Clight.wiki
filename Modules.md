@@ -26,7 +26,8 @@ _BRIGHTNESS, KEYBOARD and DIMMER are screen-server agnostic._
 
 ### Wayland support
 
-Both DPMS and GAMMA require specific wayland protocols implemented in your compositor; give a look at clightd wiki pages:
+Unfortunately on Wayland there is yet no standard protocol for gamma and dpms handling.  
+Consequently both DPMS and GAMMA require specific wayland protocols to be implemented by your compositor; give a look at clightd wiki pages:
 * [GAMMA](https://github.com/FedeDP/Clightd/wiki/Gamma#Wl)
 * [DPMS](https://github.com/FedeDP/Clightd/wiki/Dpms#Wl)
 
