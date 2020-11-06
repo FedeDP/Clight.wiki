@@ -13,3 +13,10 @@ Moreover, a desktop file to take a fast screen backlight recalibration, useful t
 
 Clight offers a clean log file, placed in $XDG_DATA_HOME/clight/.clight.log (defaults to $HOME/.local/share/clight/).    
 For any issue, please enable verbose logging and share your log file after a clight run!
+
+## Systemd-logind KillUserProcesses
+
+Some distro ship a systemd-logind conf with flag `KillUserProcesses=no`.  
+This means clight will not get killed upon user leaving the session, and will not properly get killed on system shutdown.  
+I encourage to set the flag to `yes`.  
+For more info, read here: https://fedoraproject.org/wiki/Changes/KillUserProcesses_by_default.
