@@ -4,7 +4,7 @@
 
 As clight strives to be a 0-conf software, it ships a xdg autostart desktop file.  
 This way, if your DE is xdg-compliant, clight will be automatically started for you.  
-**If your DE is not xdg-compliant or you are running any WM, just add ** 
+**If your DE is not xdg-compliant or you are running any WM, just add** 
 ```
 clight
 ```  
