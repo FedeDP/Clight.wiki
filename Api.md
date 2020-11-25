@@ -17,6 +17,7 @@ This interface exposes Clight internal state, as read-only properties that emit 
 |-|:-:|-|:-:|-|
 | Capture | bb | <ul><li>Whether to reset BACKLIGHT capture timer</li><li>Whether to only capture without changing BACKLIGHT</li></ul> | | |
 | Inhibit | b | <ul><li>Whether to inhibit dimmer module(true) or not(false)</li></ul> | | |
+| Pause | b | <ul><li>Whether to pause all clight features<li></ul> | | |
 | IncBl | d | <ul><li>Increase backlight of a certain pct</li></ul> | | |
 | DecBl | d | <ul><li>Decrease backlight of a certain pct</li></ul> | | |
 | Load | s | <ul><li>Absolute path to custom module to be loaded</li></ul> | | |
@@ -42,6 +43,7 @@ Note that it is internally redirected to org.freedesktop.ScreenSaver.Inhibit met
 | LidState | i | Current lid state: <ul><li>0 -> OPEN</li><li>1 -> CLOSED</li><li>2 -> DOCKED</li></ul> | ✔ | |
 | Inhibited | b | Whether clight is currently inhibited | ✔ | |
 | PmInhibited | b | Whether clight is currently inhibiting PowerManagement | ✔ | |
+| Suspended | b | Whether clight sees system as suspended (either because of systemd-logind PrepareForSleep signal or manual "Pause" calls | ✔ | |
 | SensorAvail | b | Whether a Sensor is currently available | ✔ | |
 | BlPct | d | Current backlight percentage | ✔ | |
 | KbdPct | d | Current keyboard backlight percentage | ✔ | |
@@ -68,6 +70,7 @@ There are sub-paths for each Clight module.
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
 | Verbose | b | Whether verbose logging is enabled | | |
+| ResumeDelay | i | Number of seconds clight awaits before restarting features after system resume | | |
 
 ## /org/clight/clight/Conf/Backlight
 
