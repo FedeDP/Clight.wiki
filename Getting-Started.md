@@ -1,5 +1,5 @@
 Clight is a C user daemon utility that aims to fully manage your display.  
-It will automagically change screen backlight level **for all monitors, even external ones,** to match ambient brightness, as computed by capturing frames from **webcam** or from an **ALS device**.  
+It will automagically change screen backlight level **for all monitors, even external ones,** to match ambient brightness, as computed by capturing frames from **webcam** or from an **ALS (Ambient Light Sensor) device**.  
 It can adjust your keyboard backlight too.   
 Moreover, it can manage your screen temperature, just like redshift does.  
 Finally, it can dim your screen after a timeout, and manage DPMS timeouts.
@@ -45,3 +45,9 @@ Location received will be then cached when clight exit. This way, if no internet
 No, it won't. Clight aims to be very power friendly. In fact, thanks to I/O multiplexing, it uses CPU only when needed.  
 Moreover, being very lightweight on resources helps too. Indeed, it will probably help you saving some battery, by setting correct screen backlight for current ambient brightness (thus avoiding wasting battery on max backlight level).  
 Finally, remember that webcam is not always on; it is used only when needed with timeouts between clusters of captures thoroughly thought and configurable (with longer timeouts while on battery).
+
+## Developer Corner
+
+Clight internally uses [Clightd](https://github.com/FedeDP/Clightd) dbus API to manage display (DPMS, Idle, Dimming, Backlight change, Screen temperature, Sensors captures).
+Clightd is in no way tied up to Clight; it can be used to build your own solution in a highly simple manner.  
+Head to the [Clightd wiki pages](https://github.com/FedeDP/Clightd/wiki) for a better overview.
