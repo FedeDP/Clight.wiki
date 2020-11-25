@@ -3,7 +3,7 @@ Welcome to the Clight wiki!
 
 1. [Getting started](https://github.com/FedeDP/Clight/wiki/Getting-Started)
 2. [Build](https://github.com/FedeDP/Clight/wiki/Build)
-3. [Startup](https://github.com/FedeDP/Clight/wiki/Start)
+3. [Startup](https://github.com/FedeDP/Clight/wiki/Startup)
 4. [Config](https://github.com/FedeDP/Clight/wiki/Config)
 5. [Modules](https://github.com/FedeDP/Clight/wiki/Modules)
 6. [ScreenSaver Inhibition](https://github.com/FedeDP/Clight/wiki/ScreenSaver-Specification)
@@ -11,5 +11,5 @@ Welcome to the Clight wiki!
     * [/org/clight/clight](https://github.com/FedeDP/Clight/wiki/Api#orgclightclight)
     * [/org/clight/clight/Conf](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconf)
 8. [Geoclue2](https://github.com/FedeDP/Clight/wiki/Geoclue2)
-9. [DE Automation](https://github.com/FedeDP/Clight/wiki/DE-Integration)
+9. [DE Automation](https://github.com/FedeDP/Clight/wiki/DE-Automation)
 10. [Custom Modules](https://github.com/FedeDP/Clight/wiki/Custom-Modules)
