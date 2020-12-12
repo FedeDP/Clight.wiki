@@ -18,7 +18,7 @@ This means that these features are all enabled by default:
 | DIMMER | ✔ | ✔ | ✔ |
 | GAMMA | ✔ | ✔ | ✔ |
 | DPMS | ✔ | ✔ | ✔ |
-| SCREEN | ✔ | | |
+| SCREEN | ✔ | ✔ | ✔ |
 
 _BRIGHTNESS, KEYBOARD and DIMMER are screen-server agnostic._
 
@@ -30,4 +30,4 @@ Unfortunately on Wayland there is yet no standard protocol for gamma and dpms ha
 Consequently both DPMS and GAMMA require specific wayland protocols to be implemented by your compositor; give a look at clightd wiki pages:
 * [GAMMA](https://github.com/FedeDP/Clightd/wiki/Gamma#Wl)
 * [DPMS](https://github.com/FedeDP/Clightd/wiki/Dpms#Wl)
-
+* [SCREEN](https://github.com/FedeDP/Clightd/wiki/Screen#Wl)
