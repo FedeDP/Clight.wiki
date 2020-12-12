@@ -15,12 +15,6 @@ No, it won't. Clight aims to be very power friendly. In fact, thanks to I/O mult
 Moreover, being very lightweight on resources helps too. Indeed, it will probably help you saving some battery, by setting correct screen backlight for current ambient brightness (thus avoiding wasting battery on max backlight level).  
 Finally, remember that webcam is not always on; it is used only when needed with timeouts between clusters of captures thoroughly thought and configurable (with longer timeouts while on battery).
 
-## Developer Corner
-
-Clight internally uses [Clightd](https://github.com/FedeDP/Clightd) dbus API to manage display (DPMS, Idle, Dimming, Backlight change, Screen temperature, Sensors captures).
-Clightd is in no way tied up to Clight; it can be used to build your own solution in a highly simple manner.  
-Head to the [Clightd wiki pages](https://github.com/FedeDP/Clightd/wiki) for a better overview.
-
 ## Main Features
 
 **Please refer to clight [conf file](https://github.com/FedeDP/Clight/blob/master/Extra/clight.conf) for a more comprehensive list, together with more informations about each feature!**
