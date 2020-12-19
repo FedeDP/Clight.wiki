@@ -36,7 +36,7 @@ And placed in either System-wide or User-local clight modules folder.
 
 ## Internal modules Availability
 
-Clight internal modules are not guaranteed to exist. Here is a short table:
+Clight internal modules are not guaranteed to be running. Here is a short table:
 
 | Modules  | Availability                                                               |
 |----------|----------------------------------------------------------------------------|
@@ -101,7 +101,6 @@ CLIGHT_MODULE("INHIBIT_BL");
 
 DECLARE_MSG(bl_req, BL_REQ);
 DECLARE_MSG(capture_req, CAPTURE_REQ);
-DECLARE_MSG(calib_req, NO_AUTOCALIB_REQ);
 
 static void init(void) {
     capture_req.capture.reset_timer = false; // avoid resetting clight internal BACKLIGHT timer
@@ -113,18 +112,19 @@ static void init(void) {
 }
 
 static void receive(const msg_t *msg, const void *userdata) {
+    DECLARE_HEAP_MSG(calib_req, NO_AUTOCALIB_REQ);
     switch (MSG_TYPE()) {
     case INHIBIT_UPD: {
         inhibit_upd *up = (inhibit_upd *)MSG_DATA();
         if (up->new) {
-            calib_req.nocalib.new = true;
-            M_PUB(&calib_req);
+            calib_req->nocalib.new = true;
+            M_PUB(calib_req);
             M_PUB(&bl_req);
             INFO("We are now inhibited! Set 100%% screen backlight.\n");
         } else {
             INFO("We're not inhibited anymore. Do a quick backlight calibration.\n");
-            calib_req.nocalib.new = false;
-            M_PUB(&calib_req);
+            calib_req->nocalib.new = false;
+            M_PUB(calib_req);
             M_PUB(&capture_req);
         }
         break;
@@ -139,6 +139,7 @@ This is somewhat more complex and offers a nice overview of all the available po
 * When you wish to publish a request to Clight private modules, you must DECLARE_MSG() with your desired message type.
 * Requests can have mandatory fields. You can check them out in public header.
 * To publish a message, you should M_PUB() your desired message's address.
+* DECLARE_HEAP_MSG() api to create an heap message that will be automatically freed when all recipients receive it. This is useful to send twice the same message being sure that each message is unique (as messages are sent per-reference).
 
 ### Automatic curve 
 
