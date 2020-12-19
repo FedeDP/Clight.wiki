@@ -139,7 +139,7 @@ This is somewhat more complex and offers a nice overview of all the available po
 * When you wish to publish a request to Clight private modules, you must DECLARE_MSG() with your desired message type.
 * Requests can have mandatory fields. You can check them out in public header.
 * To publish a message, you should M_PUB() your desired message's address.
-* DECLARE_HEAP_MSG() api to create an heap message that will be automatically freed when all recipients receive it. This is useful to send twice the same message being sure that each message is unique (as messages are sent per-reference).
+* DECLARE_HEAP_MSG() api allows creating heap messages that will be automatically freed when all recipients receive them. This is useful to be sure that each message is unique (as messages are sent per-reference).
 
 ### Automatic curve 
 
