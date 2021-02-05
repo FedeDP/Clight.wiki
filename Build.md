@@ -27,8 +27,8 @@
 * [clightd](https://github.com/FedeDP/Clightd) >= 5.0
 
 ### Optional runtime deps:
-* Geoclue2 to automatically retrieve user location (no geoclue and no user position specified will disable GAMMA support)
-* Upower to honor timeouts between captures, to use different ambient brightness -> screen backlight matching coefficients, to change dimmer timeout and to change dpms timeouts depending on ac state.  
+* _Geoclue2_ to automatically retrieve user location (no geoclue and no user position specified will disable GAMMA support)
+* _Upower_ to honor timeouts between captures, to use different ambient brightness -> screen backlight matching coefficients, to change dimmer timeout and to change dpms timeouts depending on ac state.  
 It is also used to add support for keyboard backlight.
 
 ## How to build
