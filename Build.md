@@ -17,6 +17,7 @@
 
 ### Optional build deps
 * bash-completion (needed only if you wish to have a bash completion script for clight)
+* systemd (to fetch some systemd unit related variables)
 
 ### Runtime deps:
 * libsystemd
