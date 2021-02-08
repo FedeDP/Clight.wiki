@@ -1,5 +1,20 @@
 Clight [bus api](https://github.com/FedeDP/Clight/wiki/Api) can be used to create nice small scripts.  
-An often-requested (source: reddit) feature is the possibility to change DE theme automatically, shifting from a light one during the day, to a dark one, during the night.  
+
+It is pretty useful to quickly get some things done;  
+it looks like one of the mostly requested feature is to pause autocalibration and set 100% backlight level while starting your desired video player.  
+
+This can easily be scripted by modifying video player launcher and adding:
+```
+busctl --expect-reply=false --user set-property org.clight.clight /org/clight/clight/Conf/Backlight org.clight.clight.Conf.Backlight NoAutoCalib "b" true
+busctl --user call org.clight.clight /org/clight/clight org.clight.clight IncBl "d" 1.0
+```
+before video player command, and then:
+```
+busctl --expect-reply=false --user set-property org.clight.clight /org/clight/clight/Conf/Backlight org.clight.clight.Conf.Backlight NoAutoCalib "b" false
+```
+after it, to restore previous state.
+
+Another often-requested (source: reddit) feature is the possibility to change DE theme automatically, shifting from a light one during the day, to a dark one, during the night.  
 
 While Clight won't add support for DE-specific code, the feature can be achieved quite easily through its bus api: you can listen on "Time" `PropertiesChanged` signal that is emitted at Sunrise and Sunset.  
 Such a script could look like:  
