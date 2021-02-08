@@ -1,6 +1,5 @@
 Clight [bus api](https://github.com/FedeDP/Clight/wiki/Api) can be used to create nice small scripts.  
-
-It is pretty useful to quickly get some things done;  
+It is pretty useful to quickly get some things done!  
 
 ## 100% backlight while watching movies
 
