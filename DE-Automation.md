@@ -1,6 +1,9 @@
 Clight [bus api](https://github.com/FedeDP/Clight/wiki/Api) can be used to create nice small scripts.  
 
 It is pretty useful to quickly get some things done;  
+
+## 100% backlight while watching movies
+
 it looks like one of the mostly requested feature is to pause autocalibration and set 100% backlight level while starting your desired video player.  
 
 This can easily be scripted by modifying video player launcher and adding:
@@ -13,6 +16,8 @@ before video player command, and then:
 busctl --expect-reply=false --user set-property org.clight.clight /org/clight/clight/Conf/Backlight org.clight.clight.Conf.Backlight NoAutoCalib "b" false
 ```
 after it, to restore previous state.
+
+## DE Night mode
 
 Another often-requested (source: reddit) feature is the possibility to change DE theme automatically, shifting from a light one during the day, to a dark one, during the night.  
 
