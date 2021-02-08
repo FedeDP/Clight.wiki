@@ -131,6 +131,52 @@ bus.add_signal_receiver(
 loop = GLib.MainLoop().run()
 ```
 
+**Xfce**
+```
+#!/usr/bin/env python
+
+import dbus
+import subprocess
+from gi.repository import GLib
+from dbus.mainloop.glib import DBusGMainLoop
+
+old_time = -1; # 0 -> day, 1 -> night
+
+def handle_time_change(*args):
+    global old_time
+    if 'Time' in args[1] and old_time != args[1]['Time']:
+        if args[1]['Time'] == 1:
+            # GTK theme
+            subprocess.Popen(["xfconf-query -c xsettings -p /Net/ThemeName -s", "Matcha-dark-sea"])
+            # Xfwm4 theme
+            subprocess.Popen(["xfconf-query -c xfwm4 -p /general/theme -s", "Matcha-dark-sea"])
+            # Cursor theme
+            subprocess.Popen(["xfconf-query -c xsettings -p /Gtk/CursorThemeName -s", "xcursor-breeze-snow"])
+            # Icon theme
+            subprocess.Popen(["xfconf-query -c xsettings -p /Net/IconThemeName -s", "Papirus-Dark-Maia"])
+        elif args[1]['Time'] == 0:
+            # GTK theme
+            subprocess.Popen(["xfconf-query -c xsettings -p /Net/ThemeName -s", "Matcha-sea"])
+            # Xfwm4 theme
+            subprocess.Popen(["xfconf-query -c xfwm4 -p /general/theme -s", "Matcha-sea"])
+            # Cursor theme
+            subprocess.Popen(["xfconf-query -c xsettings -p /Gtk/CursorThemeName -s", "xcursor-breeze"])
+            # Icon theme
+            subprocess.Popen(["xfconf-query -c xsettings -p /Net/IconThemeName -s", "Papirus-Maia"])
+        old_time = args[1]['Time']
+
+DBusGMainLoop(set_as_default=True)
+bus = dbus.SessionBus()
+bus.add_signal_receiver(
+    handle_time_change,
+    'PropertiesChanged',
+    'org.freedesktop.DBus.Properties',
+    path='/org/clight/clight'
+)
+
+loop = GLib.MainLoop().run()
+```
+
 Thanks [@yochananmarqos](https://github.com/yochananmarqos) for Gnome and Cinnamon scripts!  
 You can even just change your wallpaper with similar scripts, or whatever you'll come up with!  
 Happy scripting!
