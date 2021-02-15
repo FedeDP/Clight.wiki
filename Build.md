@@ -5,7 +5,7 @@
 *Remember to install your distro devel packages too, eg: `build-essential` on Ubuntu or `base-devel` on arch.*
 
 ### Build deps
-* libsystemd >= 237 (systemd/sd-bus.h) or elogind (elogind/sd-bus.h)
+* libsystemd >= 234 (systemd/sd-bus.h) or elogind (elogind/sd-bus.h)
 * libpopt (popt.h)
 * gsl (gsl/gsl_multifit.h, gsl/gsl_statistics_double.h)
 * libconfig (libconfig.h)
