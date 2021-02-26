@@ -1,5 +1,6 @@
 Welcome to the Clight wiki!
 
+You can see the [FAQ](https://github.com/FedeDP/Clight/wiki/FAQ) for a few common questions/problems.
 
 1. [Getting started](https://github.com/FedeDP/Clight/wiki/Getting-Started)
 2. [Build](https://github.com/FedeDP/Clight/wiki/Build)
