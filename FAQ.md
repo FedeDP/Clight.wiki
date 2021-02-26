@@ -1,0 +1,72 @@
+Clight may work well on its own, but where it shines is its DBus interface! You can control many aspects of how the program works through integration with other programs or your own scripts!
+
+With that being said, there may be a few common questions.
+
+## How do I pause the dimmer temporarily?
+Clight implements the Freedesktop ScreenSaver interface, meaning many programs will automatically cause Clight to pause itself. If you want finer control, you can use Clight's dbus interface:
+
+`busctl busctl --user call org.clight.clight /org/clight/clight org.clight.clight Inhibit b true`
+
+and likewise, you can use `false` to return the dimmer to normal. You can write a script to toggle inhibition:
+```python
+#!/usr/bin/env python3
+import dbus
+
+bus = dbus.SessionBus()
+prop = bus.get_object('org.clight.clight','/org/clight/clight')
+currVal = prop.Get('org.clight.clight','Inhibited',dbus_interface='org.freedesktop.DBus.Properties')
+prop.Inhibit(not currVal,dbus_interface='org.clight.clight')
+```
+
+## How do I change the backlight manually?
+Clight should automatically control your brightness to acceptable values, but if you want to override it manually, there are two ways:
+
+1) Use IncBl and DecBl to increase/decrease.
+
+These two dbus methods can be used to increase and decrease the backlight by a certain percentage.
+
+`busctl --user call org.clight.clight /org/clight/clight org.clight.clight IncBl d 0.1`
+
+will increase the backlight by 10%. Likewise, you can use DecBl to decrease by 10%.
+
+Here is another script to change the backlight:
+```python
+#!/usr/bin/env python3
+
+import dbus
+import sys
+
+bus = dbus.SessionBus()
+obj = bus.get_object('org.clight.clight','/org/clight/clight')
+
+if sys.argv[1] == '-inc':
+	obj.IncBl(float(sys.argv[2]),dbus_interface='org.clight.clight')
+if sys.argv[1] == '-dec':
+	obj.DecBl(float(sys.argv[2]),dbus_interface='org.clight.clight')
+```
+which can be used like `backlight -inc 0.1` or `backlight -dec 0.1`.
+
+2) Set the backlight directly.
+
+The DBus property BlPct can be used to set the backlight to a specific value.
+
+`busctl call org.clightd.clightd /org/clightd/clightd/Backlight org.clightd.clightd.Backlight SetAll d\(bdu\)s 0.5 false 0 0 ""`
+
+where 0.5 can be changed to the desired value.
+
+## If I change the backlight manually, Clight returns it to how it was!
+Clight automatically changes the backlight on a timer. You can use the following DBus call to prevent this:
+
+`busctl --user set-property org.clight.clight /org/clight/clight/Conf/Backlight org.clight.clight.Conf.Backlight NoAutoCalib b true`
+
+and `false` to return to normal. This can again be put in a script to toggle whenever you need to:
+
+```python
+#!/usr/bin/env python3
+import dbus
+
+bus = dbus.SessionBus()
+prop = bus.get_object('org.clight.clight','/org/clight/clight/Conf/Backlight')
+currVal = prop.Get('org.clight.clight.Conf.Backlight','NoAutoCalib',dbus_interface='org.freedesktop.DBus.Properties')
+prop.Set('org.clight.clight.Conf.Backlight','NoAutoCalib',not currVal,dbus_interface='org.freedesktop.DBus.Properties')
+```
