@@ -24,7 +24,8 @@ Clight log is located in `$XDG_DATA_HOME/clight/clight.log`; normally it should 
 
 ### Where is Clight conf?
 
-Clight conf file is located in `/etc/default/clight.conf`.
+Clight conf file is located in `/etc/default/clight.conf`.  
+For more info: https://github.com/FedeDP/Clight/wiki/Config.
 
 ### How to enable verbose mode?
 
@@ -38,6 +39,12 @@ I encourage to set the flag to `yes`.
 For more info, read here: https://fedoraproject.org/wiki/Changes/KillUserProcesses_by_default.  
 You can check your system current KillUserProcesses value through dbus:  
 `busctl get-property org.freedesktop.login1 /org/freedesktop/login1 org.freedesktop.login1.Manager KillUserProcesses`
+
+### I heard Clight works on wayland too; it is doing nothing here though!
+
+Unfortunately on Wayland there is yet no standard protocol for gamma, dpms and screenshots handling.  
+Most probably your DE does not implement specific protocols.  
+For more info: https://github.com/FedeDP/Clight/wiki/Modules#wayland-support.
 
 ### Geoclue asks for permission
 
@@ -61,7 +68,7 @@ Sadly, a new Geoclue issue is once more slowing down Clight startup of 20s as of
 
 ### How do I pause the dimmer temporarily?
 
-Clight implements the Freedesktop ScreenSaver interface, meaning many programs will automatically cause Clight to pause itself. If you want finer control, you can use Clight's dbus interface:
+Clight implements the [Freedesktop ScreenSaver interface](https://github.com/FedeDP/Clight/wiki/ScreenSaver-Specification), meaning many programs will automatically cause Clight to pause itself. If you want finer control, you can use Clight's dbus interface:
 
 `busctl busctl --user call org.clight.clight /org/clight/clight org.clight.clight Inhibit b true`
 
