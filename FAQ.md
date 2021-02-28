@@ -2,6 +2,12 @@ Clight may work well on its own, but where it shines is its DBus interface! You 
 
 With that being said, there may be a few common questions.
 
+[How do I pause the dimmer temporarily?](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
+
+[How do I change the backlight manually?](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-change-the-backlight-manually)
+
+[If I change the backlight manually, Clight returns it to how it was!](https://github.com/FedeDP/Clight/wiki/FAQ#if-i-change-the-backlight-manually-clight-returns-it-to-how-it-was)
+
 ## How do I pause the dimmer temporarily?
 Clight implements the Freedesktop ScreenSaver interface, meaning many programs will automatically cause Clight to pause itself. If you want finer control, you can use Clight's dbus interface:
 
