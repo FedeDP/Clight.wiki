@@ -2,13 +2,17 @@ Clight may work well on its own, but where it shines is its DBus interface! You 
 
 With that being said, there may be a few common questions.
 
-[How do I pause the dimmer temporarily?](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
+## Table of contents
 
-[How do I change the backlight manually?](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-change-the-backlight-manually)
+1. [Dbus-related](DBus)
+    - [Pausing dimmer](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
+    - [Manually changing backlight](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
+    - [Pausing automatic backlight calibration](https://github.com/FedeDP/Clight/wiki/FAQ#if-i-change-the-backlight-manually-clight-returns-it-to-how-it-was)
 
-[If I change the backlight manually, Clight returns it to how it was!](https://github.com/FedeDP/Clight/wiki/FAQ#if-i-change-the-backlight-manually-clight-returns-it-to-how-it-was)
+## DBus tricks
 
-## How do I pause the dimmer temporarily?
+### How do I pause the dimmer temporarily?
+
 Clight implements the Freedesktop ScreenSaver interface, meaning many programs will automatically cause Clight to pause itself. If you want finer control, you can use Clight's dbus interface:
 
 `busctl busctl --user call org.clight.clight /org/clight/clight org.clight.clight Inhibit b true`
@@ -24,7 +28,8 @@ currVal = prop.Get('org.clight.clight','Inhibited',dbus_interface='org.freedeskt
 prop.Inhibit(not currVal,dbus_interface='org.clight.clight')
 ```
 
-## How do I change the backlight manually?
+### How do I change the backlight manually?
+
 Clight should automatically control your brightness to acceptable values, but if you want to override it manually, there are two ways:
 
 1) Use IncBl and DecBl to increase/decrease.
@@ -60,7 +65,8 @@ The DBus property BlPct can be used to set the backlight to a specific value.
 
 where 0.5 can be changed to the desired value.
 
-## If I change the backlight manually, Clight returns it to how it was!
+### If I change the backlight manually, Clight returns it to how it was!
+
 Clight automatically changes the backlight on a timer. You can use the following DBus call to prevent this:
 
 `busctl --user set-property org.clight.clight /org/clight/clight/Conf/Backlight org.clight.clight.Conf.Backlight NoAutoCalib b true`
