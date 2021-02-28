@@ -5,10 +5,10 @@ An often-requested feature is the possibility to change DE theme automatically, 
 While Clight won't add support for DE-specific code, the feature can be achieved quite easily through its bus api: you can listen on "Time" `PropertiesChanged` signal that is emitted at Sunrise and Sunset.  
 Such a script could look like:  
 
-1. [KDE](https://github.com/FedeDP/Clight/wiki/Getting-Started)
-2. [Build](https://github.com/FedeDP/Clight/wiki/Build)
-3. [Startup](https://github.com/FedeDP/Clight/wiki/Startup)
-4. [Config](https://github.com/FedeDP/Clight/wiki/Config)
+1. [KDE](https://github.com/FedeDP/Clight/wiki/DE-Night-Mode-scripts#kde)
+2. [Gnome](https://github.com/FedeDP/Clight/wiki/DE-Night-Mode-scripts#gnome)
+3. [Cinnamon](https://github.com/FedeDP/Clight/wiki/DE-Night-Mode-scripts#cinnamon)
+4. [Xfce](https://github.com/FedeDP/Clight/wiki/DE-Night-Mode-scripts#xfce)
 
 ### KDE
  
