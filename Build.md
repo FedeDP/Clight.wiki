@@ -60,20 +60,36 @@ Installation - Generic OS
     # make install
 
 Installation - Red Hat/Fedora
-----------------------
+-----------------------------
 
     $ cpack -G RPM
 
 And finally install generated RPM package.
 
 Installation - Debian/Ubuntu
----------------------
+----------------------------
 
     $ cpack -G DEB
 
 And finally install generated DEB package.
 
 That's it.
+
+Installation - OpenSuse
+-----------------------
+
+* Go to “Clight” page at: https://software.opensuse.org/package/Clight
+* Select your distro version
+* Click on “display experimental package”
+* Click on “one click installation”
+* Accept opening one click file with Yast
+* Accept all steps by clicking “Next” and finally “Terminate”
+
+**Warning : you must fill the root password blindly, be cautious.**  
+If you type the wrong password then just abandon the procedure and repeat it.  
+
+
+This procedure installs bot Clight and Clightd; moreover, it adds a new `hardware` repo.
 
 ## Dealing with dependencies
 
