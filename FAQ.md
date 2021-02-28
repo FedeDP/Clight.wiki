@@ -1,7 +1,3 @@
-Clight may work well on its own, but where it shines is its DBus interface! You can control many aspects of how the program works through integration with other programs or your own scripts!
-
-With that being said, there may be a few common questions.
-
 ## Table of contents
 
 1. [Common issues](https://github.com/FedeDP/Clight/wiki/FAQ#common-issues)
@@ -18,6 +14,8 @@ With that being said, there may be a few common questions.
     - [Pausing automatic backlight calibration](https://github.com/FedeDP/Clight/wiki/FAQ#if-i-change-the-backlight-manually-clight-returns-it-to-how-it-was)
 
 ## Common Issues
+
+This is a list of the most commonly asked questions.
 
 ### Where is Clight log?
 
@@ -66,6 +64,8 @@ A PR was sent to geoclue2 to fix this issue, and it was shipped as part of geocl
 Sadly, a new Geoclue issue is once more slowing down Clight startup of 20s as of version 2.5.7, see here: https://gitlab.freedesktop.org/geoclue/geoclue/-/issues/141.
 
 ## DBus tricks
+
+Clight may work well on its own, but where it shines is its DBus interface! You can control many aspects of how the program works through integration with other programs or your own scripts!
 
 ### How do I pause the dimmer temporarily?
 
