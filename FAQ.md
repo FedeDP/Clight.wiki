@@ -94,13 +94,13 @@ Finally, Clight desktop file has a quick action to pause/resume backlight autoca
 
 ### Geoclue asks for permission
 
-Please try to append following lines to /etc/geoclue/geoclue.conf:
-
+Please try to append following lines to /etc/geoclue/geoclue.conf:  
+```
 [clightc]
 allowed=true
 system=false
 users=
-
+```  
 If issues persist, please fill a bug report.
 
 ### Clight takes up to 20s to start
