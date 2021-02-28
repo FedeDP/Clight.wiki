@@ -9,8 +9,8 @@ With that being said, there may be a few common questions.
     - [Manually changing backlight](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
     - [Pausing automatic backlight calibration](https://github.com/FedeDP/Clight/wiki/FAQ#if-i-change-the-backlight-manually-clight-returns-it-to-how-it-was)
 2. [Common issues](https://github.com/FedeDP/Clight/wiki/FAQ#common-issues)
-    - [Geoclue asks for permissions](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
-    - [Clight is slow to start](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
+    - [Geoclue asks for permissions](https://github.com/FedeDP/Clight/wiki/FAQ#geoclue-asks-for-permission)
+    - [Clight is slow to start](https://github.com/FedeDP/Clight/wiki/FAQ#clight-takes-up-to-20s-to-start)
 
 ## DBus tricks
 
