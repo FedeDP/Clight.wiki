@@ -78,6 +78,8 @@ That's it.
 Installation - OpenSuse
 -----------------------
 
+OpenSuse offers Clight in its repositories; to install it:  
+
 * Go to “Clight” page at: https://software.opensuse.org/package/Clight
 * Select your distro version
 * Click on “display experimental package”
