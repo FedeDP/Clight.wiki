@@ -8,6 +8,9 @@ With that being said, there may be a few common questions.
     - [Pausing dimmer](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
     - [Manually changing backlight](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
     - [Pausing automatic backlight calibration](https://github.com/FedeDP/Clight/wiki/FAQ#if-i-change-the-backlight-manually-clight-returns-it-to-how-it-was)
+2. [Common issues](https://github.com/FedeDP/Clight/wiki/FAQ#common-issues)
+    - [Geoclue asks for permissions](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
+    - [Clight is slow to start](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
 
 ## DBus tricks
 
@@ -86,3 +89,23 @@ prop.Set('org.clight.clight.Conf.Backlight','NoAutoCalib',not currVal,dbus_inter
 ```
 
 Finally, Clight desktop file has a quick action to pause/resume backlight autocalibration.
+
+## Common Issues
+
+### Geoclue asks for permission
+
+Please try to append following lines to /etc/geoclue/geoclue.conf:
+
+[clightc]
+allowed=true
+system=false
+users=
+
+If issues persist, please fill a bug report.
+
+### Clight takes up to 20s to start
+
+Recent geoclue2 (2.5.1) has some weird issue and it takes an insane amount of time to start.  
+It will delay Clight autostart of circa 20s.  
+A PR was sent to geoclue2 to fix this issue, and it was shipped as part of geoclue2 version 2.5.4.  
+Sadly, a new Geoclue issue is once more slowing down Clight startup of 20s as of version 2.5.7, see here: https://gitlab.freedesktop.org/geoclue/geoclue/-/issues/141.
