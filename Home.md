@@ -11,5 +11,5 @@ You can see the [FAQ](https://github.com/FedeDP/Clight/wiki/FAQ) for a few commo
 7. [Bus API](https://github.com/FedeDP/Clight/wiki/Api)
     * [/org/clight/clight](https://github.com/FedeDP/Clight/wiki/Api#orgclightclight)
     * [/org/clight/clight/Conf](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconf)
-8. [DE Automation](https://github.com/FedeDP/Clight/wiki/DE-Automation)
+8. [DE Night Mode](https://github.com/FedeDP/Clight/wiki/DE-Night-Mode-scripts)
 9. [Custom Modules](https://github.com/FedeDP/Clight/wiki/Custom-Modules)
