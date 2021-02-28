@@ -5,7 +5,13 @@ An often-requested feature is the possibility to change DE theme automatically, 
 While Clight won't add support for DE-specific code, the feature can be achieved quite easily through its bus api: you can listen on "Time" `PropertiesChanged` signal that is emitted at Sunrise and Sunset.  
 Such a script could look like:  
 
-**KDE**  
+1. [KDE](https://github.com/FedeDP/Clight/wiki/Getting-Started)
+2. [Build](https://github.com/FedeDP/Clight/wiki/Build)
+3. [Startup](https://github.com/FedeDP/Clight/wiki/Startup)
+4. [Config](https://github.com/FedeDP/Clight/wiki/Config)
+
+### KDE
+ 
 ```
 #!/usr/bin/env python
 
@@ -37,7 +43,8 @@ bus.add_signal_receiver(
 loop = GLib.MainLoop().run()
 ```
 
-**GNOME**  
+### Gnome
+
 ```
 #!/usr/bin/env python
 
@@ -83,7 +90,8 @@ bus.add_signal_receiver(
 loop = GLib.MainLoop().run()
 ```
 
-**Cinnamon**  
+### Cinnamon
+
 ```
 #!/usr/bin/env python
 
@@ -133,7 +141,8 @@ bus.add_signal_receiver(
 loop = GLib.MainLoop().run()
 ```
 
-**Xfce**
+### Xfce
+
 ```
 #!/usr/bin/env python
 
