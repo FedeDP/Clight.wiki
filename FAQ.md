@@ -8,6 +8,7 @@ With that being said, there may be a few common questions.
     - [Where is the log file located?](https://github.com/FedeDP/Clight/wiki/FAQ#where-is-clight-log)
     - [Where is the conf file located?](https://github.com/FedeDP/Clight/wiki/FAQ#where-is-clight-conf)
     - [How to enable verbose mode?](https://github.com/FedeDP/Clight/wiki/FAQ#how-to-enable-verbose-mode)
+    - [I killed my user session but Clight keeps running?]()
     - [Geoclue asks for permissions](https://github.com/FedeDP/Clight/wiki/FAQ#geoclue-asks-for-permission)
     - [Clight is slow to start](https://github.com/FedeDP/Clight/wiki/FAQ#clight-takes-up-to-20s-to-start)
 2. [Dbus tricks](https://github.com/FedeDP/Clight/wiki/FAQ#dbus-tricks)
@@ -28,6 +29,15 @@ Clight conf file is located in `/etc/default/clight.conf`.
 ### How to enable verbose mode?
 
 Open Clight conf file and uncomment `verbose = true;` line.
+
+### Clight keeps running even after my session was killed
+
+Some distro ship a systemd-logind conf with flag `KillUserProcesses=no`.  
+This means clight will not get killed upon user leaving the session, and will not properly get killed on system shutdown.  
+I encourage to set the flag to `yes`.  
+For more info, read here: https://fedoraproject.org/wiki/Changes/KillUserProcesses_by_default.  
+You can check your system current KillUserProcesses value through dbus:  
+`busctl get-property org.freedesktop.login1 /org/freedesktop/login1 org.freedesktop.login1.Manager KillUserProcesses`
 
 ### Geoclue asks for permission
 
