@@ -12,7 +12,8 @@
     - [Pausing dimmer](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
     - [Manually changing backlight](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
     - [Pausing automatic backlight calibration](https://github.com/FedeDP/Clight/wiki/FAQ#if-i-change-the-backlight-manually-clight-returns-it-to-how-it-was)
-    - [Setting 100% backlight upon opening the movie player]
+    - [Setting 100% backlight upon opening the movie player](https://github.com/FedeDP/Clight/wiki/FAQ#i-want-to-set-100-backlight-when-opening-vlc-to-watch-a-movie)
+    - [DE night theme](https://github.com/FedeDP/Clight/wiki/FAQ#DE-night-theme)
 
 ## Common Issues
 
@@ -157,3 +158,8 @@ before video player command, and then:
 busctl --user set-property org.clight.clight /org/clight/clight/Conf/Backlight org.clight.clight.Conf.Backlight NoAutoCalib "b" false
 ```
 after it, to enable back automatic screen backlight calibration. 
+
+### DE Night Theme
+
+Again, this is super easy using Clight dbus API.  
+Please, head to https://github.com/FedeDP/Clight/wiki/DE-Night-Mode-scripts for a list of scripts for various DEs.
