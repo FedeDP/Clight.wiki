@@ -11,7 +11,7 @@ Such a script could look like:
 4. [Xfce](https://github.com/FedeDP/Clight/wiki/DE-Night-Mode-scripts#xfce)
 
 ### KDE
- 
+
 ```
 #!/usr/bin/env python
 
