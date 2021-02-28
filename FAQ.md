@@ -123,13 +123,14 @@ The DBus property BlPct can be used to set the backlight to a specific value.
 
 where 0.5 can be changed to the desired value.
 
-### If I change the backlight manually, Clight returns it to how it was!
+### Stop Clight calibrating backlight
 
-Clight automatically changes the backlight on a timer. You can use the following DBus call to prevent this:
+You can use the following DBus call to disable automatic screen backlight calibration:
 
 `busctl --user set-property org.clight.clight /org/clight/clight/Conf/Backlight org.clight.clight.Conf.Backlight NoAutoCalib b true`
 
-and `false` to return to normal. This can again be put in a script to toggle whenever you need to:
+Use `false` to enable it back.  
+This can again be put in a script to toggle whenever you need to:
 
 ```python
 #!/usr/bin/env python3
