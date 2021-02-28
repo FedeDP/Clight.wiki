@@ -28,6 +28,8 @@ currVal = prop.Get('org.clight.clight','Inhibited',dbus_interface='org.freedeskt
 prop.Inhibit(not currVal,dbus_interface='org.clight.clight')
 ```
 
+Finally, Clight desktop file has a quick action to pause/resume dimmer.
+
 ### How do I change the backlight manually?
 
 Clight should automatically control your brightness to acceptable values, but if you want to override it manually, there are two ways:
@@ -82,3 +84,5 @@ prop = bus.get_object('org.clight.clight','/org/clight/clight/Conf/Backlight')
 currVal = prop.Get('org.clight.clight.Conf.Backlight','NoAutoCalib',dbus_interface='org.freedesktop.DBus.Properties')
 prop.Set('org.clight.clight.Conf.Backlight','NoAutoCalib',not currVal,dbus_interface='org.freedesktop.DBus.Properties')
 ```
+
+Finally, Clight desktop file has a quick action to pause/resume backlight autocalibration.
