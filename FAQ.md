@@ -92,6 +92,18 @@ Finally, Clight desktop file has a quick action to pause/resume backlight autoca
 
 ## Common Issues
 
+### Where is Clight log?
+
+Clight log is located in `$XDG_DATA_HOME/clight/clight.log`; normally it should resolve to `.local/share/clight/clight.log`.
+
+### Where is Clight conf?
+
+Clight conf file is located in `/etc/default/clight.conf`.
+
+### How to enable verbose mode?
+
+Open Clight conf file and uncomment `verbose = true;` line.
+
 ### Geoclue asks for permission
 
 Please try to append following lines to /etc/geoclue/geoclue.conf:  
