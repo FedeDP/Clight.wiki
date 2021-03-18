@@ -23,16 +23,15 @@ Finally, remember that webcam is not always on; it is used only when needed with
 * Lots of [configurations](https://github.com/FedeDP/Clight/wiki/Config) available
 * Per-user conf file support, placed $XDG_CONFIG_HOME/clight.conf (fallbacks to $HOME/.config/)
 * Granular configurations: for example, you can set different timeouts for AC or BATTERY states
-* Provides a desktop files to quickly take a screen calibration; moreover it provides 4 additional actions: "Pause screen dimmer" and "Resume screen dimmer", useful where org.freedesktop.ScreenSaver API is not supported, plus "Pause backlight calibration" and "resume backlight calibration"
-* Highly [modular](https://github.com/FedeDP/Clight/wiki/Modules) thanks to [libmodule](https://github.com/FedeDP/libmodule)
-* Smart detection: it will automatically disable unsupported modules on current setup (eg: DPMS on wayland), avoid to waste any resource on them
-* Webcam and ALS sensors support for ambient brightess to BACKLIGHT mapping
-* Detects whenever an USB webcam is attached/detached and consequently resumes/pauses backlight module
+* Provides a desktop files to quickly take a screen calibration and with most commonly needed additional actions
+* Smart detection: modules will only be started when needed (eg: UPower is not started on desktop PCs)
+* Webcam and ALS sensors support for ambient brightess capturing (see https://github.com/FedeDP/Clightd/wiki/Sensors)
+* Detects whenever a sensor is attached/detached and consequently resumes/pauses backlight module
 * External monitors support, thanks to [ddcutil](https://github.com/rockowitz/ddcutil)
 * Keyboard Backlight calibration support
 * GAMMA support: it will compute sunset and sunrise and will automatically change screen temperature (just like redshift does)
 * Ambient-brightness-based GAMMA; it means that screen temperature will be updated to match ambient brightness instead of sunrise/sunset based, using same curve specified for backlight.
-* DIMMER support: it will dim your screen after specified timeout of user inactivity (ie: no mouse/keyboard interactions); works on wayland and tty too!
+* DIMMER support: it will dim your screen after specified timeout of user inactivity (ie: no mouse/keyboard interactions)
 * DPMS support: it will switch off your screen after desired timeout has elapsed
 * A very simple SCREEN-emitted light compensation support
 * Smooth GAMMA/DIMMER/BACKLIGHT transitions
