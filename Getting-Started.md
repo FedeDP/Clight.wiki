@@ -40,7 +40,7 @@ Location received will be then cached when clight exit. This way, if no internet
 * --sunrise/--sunset times user-specified support: gamma nightly temp will be setted at sunset time, daily temp at sunrise time.
 * UPower support, to set longer timeouts between captures while on battery, in order to save some energy.
 * Docked state support, for laptops: when laptop lid is closed, "Docked" state is checked. It can manage a "Docked" state as an inhibtion for DIMMER and DPMS
-* [org.freedesktop.ScreenSaver](https://people.freedesktop.org/~hadess/idle-inhibition-spec/re01.html) interface support. Thus, when for example watching a youtube video from chromium, DIMMER and DPMS will be inibited.
+* [org.freedesktop.ScreenSaver](https://github.com/FedeDP/Clight/wiki/ScreenSaver-Specification) interface support. Thus, when for example watching a youtube video from chromium, DIMMER and DPMS will be inibited.
 * Nice [dbus interface](https://github.com/FedeDP/Clight/wiki/Api)
 * Ships an autocompletion script for bash
 * It supports [custom modules](https://github.com/FedeDP/Clight/wiki/Custom-Modules), runtime loaded
