@@ -141,6 +141,65 @@ This is somewhat more complex and offers a nice overview of all the available po
 * To publish a message, you should M_PUB() your desired message's address.
 * DECLARE_HEAP_MSG() api allows creating heap messages that will be automatically freed when all recipients receive them. This is useful to be sure that each message is unique (as messages are sent per-reference).
 
+### Notifier
+
+This one is a small module that will listen for SUNRISE/SUNSET/LOCATION updates and send notifications to the user through libnotify.  
+Again, it can obviously be expanded as much as you wish!  
+It needs libnotify (`libnotify-dev` on ubuntu), and can be built with:  
+```
+gcc -shared -fPIC notifier.c -o notifier -Wno-unused `pkg-config --cflags --libs libnotify`
+```
+```
+#include <clight/public.h>
+#include <stdlib.h>
+#include<libnotify/notify.h>
+
+CLIGHT_MODULE("NOTIFIER");
+
+static void init(void) {
+    M_SUB(SUNRISE_UPD);
+    M_SUB(SUNSET_UPD);
+    M_SUB(LOC_UPD);
+    
+    notify_init("clight-notify");
+}
+
+static void receive(const msg_t *msg, const void *userdata) {
+    char *title = NULL, *message = NULL;
+    switch (MSG_TYPE()) {
+    case SUNRISE_UPD: {
+        evt_upd *sunrise = (evt_upd *)MSG_DATA();
+        title = strdup("Sunrise Update");
+        message = strdup(ctime(&sunrise->new));
+        break;
+    }
+    case SUNSET_UPD: {
+        evt_upd *sunset = (evt_upd *)MSG_DATA();
+        title = strdup("Sunset Update");
+        message = strdup(ctime(&sunset->new));
+        break;
+    }
+    case LOC_UPD: {
+        loc_upd *loc = (loc_upd *)MSG_DATA();
+        title = strdup("Location Update");
+        char msg[64];
+        sprintf(msg, "New location: %.2lf, %.2lf", loc->new.lat, loc->new.lon);
+        message = strdup(msg);
+        break;
+    }
+    default:
+        break;
+    }
+    
+    if (title && message) {
+        NotifyNotification *notif = notify_notification_new(title, message, NULL);
+        notify_notification_show(notif, NULL);
+        free(title);
+        free(message);
+    }
+}
+```
+
 ### Automatic curve 
 
 User [NICHOLAS85](https://github.com/NICHOLAS85) has created a trendlog custom module, to automatically log any Clight ambient brightness together with currently user-setted backlight.  
