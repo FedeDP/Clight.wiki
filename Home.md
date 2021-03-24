@@ -13,3 +13,6 @@ You can see the [FAQ](https://github.com/FedeDP/Clight/wiki/FAQ) for a few commo
     * [/org/clight/clight/Conf](https://github.com/FedeDP/Clight/wiki/Api#orgclightclightconf)
 8. [DE Night Mode](https://github.com/FedeDP/Clight/wiki/DE-Night-Mode-scripts)
 9. [Custom Modules](https://github.com/FedeDP/Clight/wiki/Custom-Modules)
+    * [Night mode](https://github.com/FedeDP/Clight/wiki/Custom-Modules#night-de-theme)
+    * [Autoinhibit backlight](https://github.com/FedeDP/Clight/wiki/Custom-Modules#inhibit-backlight)
+    * [Notifier](https://github.com/FedeDP/Clight/wiki/Custom-Modules#notifier)
