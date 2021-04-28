@@ -11,7 +11,7 @@
 2. [Dbus tricks](https://github.com/FedeDP/Clight/wiki/FAQ#dbus-tricks)
     - [Pausing dimmer](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
     - [Manually changing backlight](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
-    - [Pausing automatic backlight calibration](https://github.com/FedeDP/Clight/wiki/FAQ#if-i-change-the-backlight-manually-clight-returns-it-to-how-it-was)
+    - [Pausing automatic backlight calibration](https://github.com/FedeDP/Clight/wiki/FAQ#stop-clight-calibrating-backlight)
     - [Setting 100% backlight upon opening the movie player](https://github.com/FedeDP/Clight/wiki/FAQ#i-want-to-set-100-backlight-when-opening-vlc-to-watch-a-movie)
     - [DE night theme](https://github.com/FedeDP/Clight/wiki/FAQ#DE-night-theme)
 
