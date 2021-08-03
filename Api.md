@@ -112,8 +112,8 @@ There are sub-paths for each Clight module.
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
 | Dim | b | Whether keyboard should be dimmed on user inactivity (following DIMMER/DPMS modules) | | |
-| AcPoints | ad | Ambient brightness to backlight level curve points on AC | | ✔ |
-| BattPoints | ad | Ambient brightness to backlight level curve points on BATT | | ✔ |
+| AcPoints | ad | Ambient brightness to keyboard backlight level curve points on AC | | ✔ |
+| BattPoints | ad | Ambient brightness to keyboard backlight level curve points on BATT | | ✔ |
 
 ## /org/clight/clight/Conf/Gamma
 
