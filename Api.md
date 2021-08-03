@@ -112,7 +112,6 @@ There are sub-paths for each Clight module.
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
 | Dim | b | Whether keyboard should be dimmed on user inactivity (following DIMMER/DPMS modules) | | |
-| AmbBrThresh | d | Ambient brightness threshold above which keyboard backlight is switched off | | |
 
 ## /org/clight/clight/Conf/Gamma
 
