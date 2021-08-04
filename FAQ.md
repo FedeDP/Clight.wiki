@@ -1,7 +1,7 @@
 ## Table of contents
 
 1. [Common issues](https://github.com/FedeDP/Clight/wiki/FAQ#common-issues)
-    - [Clight is not doing anything](https://github.com/FedeDP/Clight/wiki/FAQ#where-is-clight-log)
+    - [Clight is not doing anything](https://github.com/FedeDP/Clight/wiki/FAQ#clight-is-not-doing-anything)
     - [Where is the log file located?](https://github.com/FedeDP/Clight/wiki/FAQ#where-is-clight-log)
     - [Where is the conf file located?](https://github.com/FedeDP/Clight/wiki/FAQ#where-is-clight-conf)
     - [How to enable verbose mode?](https://github.com/FedeDP/Clight/wiki/FAQ#how-to-enable-verbose-mode)
