@@ -48,7 +48,7 @@ For more info, read here: https://fedoraproject.org/wiki/Changes/KillUserProcess
 You can check your system current KillUserProcesses value through dbus:  
 `busctl get-property org.freedesktop.login1 /org/freedesktop/login1 org.freedesktop.login1.Manager KillUserProcesses`
 
-### I heard Clight works on wayland too; it is doing nothing here though!
+### Clight on wayland
 
 Unfortunately on Wayland there is yet no standard protocol for gamma, dpms and screenshots handling.  
 Most probably your DE does not implement specific protocols.  
