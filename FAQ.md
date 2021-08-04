@@ -1,11 +1,12 @@
 ## Table of contents
 
 1. [Common issues](https://github.com/FedeDP/Clight/wiki/FAQ#common-issues)
+    - [Clight is not doing anything](https://github.com/FedeDP/Clight/wiki/FAQ#where-is-clight-log)
     - [Where is the log file located?](https://github.com/FedeDP/Clight/wiki/FAQ#where-is-clight-log)
     - [Where is the conf file located?](https://github.com/FedeDP/Clight/wiki/FAQ#where-is-clight-conf)
     - [How to enable verbose mode?](https://github.com/FedeDP/Clight/wiki/FAQ#how-to-enable-verbose-mode)
     - [I killed my user session but Clight keeps running?](https://github.com/FedeDP/Clight/wiki/FAQ#clight-keeps-running-even-after-my-session-was-killed)
-    - [Clight does nothing on wayland](https://github.com/FedeDP/Clight/wiki/FAQ#i-heard-clight-works-on-wayland-too-it-is-doing-nothing-here-though)
+    - [Clight on wayland](https://github.com/FedeDP/Clight/wiki/FAQ#i-heard-clight-works-on-wayland-too-it-is-doing-nothing-here-though)
     - [Geoclue asks for permissions](https://github.com/FedeDP/Clight/wiki/FAQ#geoclue-asks-for-permission)
     - [Clight is slow to start](https://github.com/FedeDP/Clight/wiki/FAQ#clight-takes-up-to-20s-to-start)
 2. [Dbus tricks](https://github.com/FedeDP/Clight/wiki/FAQ#dbus-tricks)
@@ -18,6 +19,12 @@
 ## Common Issues
 
 This is a list of the most commonly asked questions.
+
+### Clight is not doing anything!
+
+Most probably this is the first time you run Clight, and geoclue is not giving any user location; thus, Clight can't do anything but wait for geoclue.  
+Note: Clight can work without geoclue altogether, but if geoclue is installed Clight awaits for it to send a location (when no cached info is available).  
+You should either debug geoclue (maybe running `/usr/lib/geoclue-2.0/demos/where-am-i` and checking its output, or see common issues below), or set latitude and longitude in Clight conf file (or by quickly passing `--lat` and `--lon` cmdline options).
 
 ### Where is Clight log?
 
@@ -34,7 +41,7 @@ Open Clight conf file and uncomment `verbose = true;` line.
 
 ### Clight keeps running even after my session was killed
 
-Some distro ship a systemd-logind conf with flag `KillUserProcesses=no`.  
+Some distro ship a systemd-logind conf (/etc/systemd/logind.conf) with flag `KillUserProcesses=no`.  
 This means clight will not get killed upon user leaving the session, and will not properly get killed on system shutdown.  
 I encourage to set the flag to `yes`.  
 For more info, read here: https://fedoraproject.org/wiki/Changes/KillUserProcesses_by_default.  
