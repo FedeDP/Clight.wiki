@@ -33,7 +33,7 @@ Clight log is located in `$XDG_DATA_HOME/clight/clight.log`; normally it should 
 ### Where is Clight conf?
 
 Clight conf file is located in `/etc/default/clight.conf`.  
-For more info: https://github.com/FedeDP/Clight/wiki/Config.
+For more info: https://github.com/FedeDP/Clight/wiki/Config and `man clight`.
 
 ### How to enable verbose mode?
 
