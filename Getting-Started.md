@@ -44,3 +44,4 @@ Location received will be then cached when clight exit. This way, if no internet
 * Nice [dbus interface](https://github.com/FedeDP/Clight/wiki/Api)
 * Ships an autocompletion script for bash
 * It supports [custom modules](https://github.com/FedeDP/Clight/wiki/Custom-Modules), runtime loaded
+* Man page: `man clight`
