@@ -4,6 +4,8 @@ It can adjust your keyboard backlight too.
 Moreover, it can manage your screen temperature, just like redshift does.  
 Finally, it can dim your screen after a timeout, and manage DPMS timeouts.
 
+For a quick overview, you can run `man clight` to see Clight's man pages.  
+
 ## Name origin
 Name _Clight_ was inspired by some different sources.  
 First of all it obviously stands for [C Light](https://en.wikipedia.org/wiki/Speed_of_light).  
