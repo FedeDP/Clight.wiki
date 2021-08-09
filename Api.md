@@ -105,7 +105,7 @@ There are sub-paths for each Clight module.
 | AcPoints | ad | Ambient brightness to backlight level curve points on AC | | |
 | BattPoints | ad | Ambient brightness to backlight level curve points on BATT | | |
 
-## /org/clight/clight/Conf/Keyboard
+## /org/clight/clight/Conf/Kbd
 
 ### Bus Properties
 
