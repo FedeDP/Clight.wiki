@@ -91,6 +91,7 @@ There are sub-paths for each Clight module.
 | BattDayTimeout | i | Timeout between captures during the day on BATT | | |
 | BattNightTimeout | i | Timeout between captures during the night on BATT | | |
 | BattEventTimeout | i | Timeout between captures during an event on BATT | | |
+| RestoreOnExit | b | Whether to restore previous backlight level upon clight leaving | | |
 
 ## /org/clight/clight/Conf/Sensor
 
@@ -128,7 +129,7 @@ There are sub-paths for each Clight module.
 | DayTemp | i | Daily screen temperature | | |
 | NightTemp | i | Night screen temperature | | |
 | LongTransition | b | Whether redshift-like gamma transition is enabled | | |
-
+| RestoreOnExit | b | Whether to restore previous screen temperature upon clight leaving | | |
 
 ## /org/clight/clight/Conf/Daytime
 
