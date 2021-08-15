@@ -17,7 +17,7 @@ This interface exposes Clight internal state, as read-only properties that emit 
 |-|:-:|-|:-:|-|
 | Capture | bb | <ul><li>Whether to reset BACKLIGHT capture timer</li><li>Whether to only capture without changing BACKLIGHT</li></ul> | | |
 | Inhibit | b | <ul><li>Whether to inhibit dimmer module(true) or not(false)</li></ul> | | |
-| Pause | b | <ul><li>Whether to pause all clight features<li></ul> | | |
+| Pause | b | <ul><li>Whether to pause all clight features</li></ul> | | |
 | IncBl | d | <ul><li>Increase backlight of a certain pct</li></ul> | | |
 | DecBl | d | <ul><li>Decrease backlight of a certain pct</li></ul> | | |
 | Load | s | <ul><li>Absolute path to custom module to be loaded</li></ul> | | |
@@ -112,8 +112,8 @@ There are sub-paths for each Clight module.
 
 | Method | IN | IN values | OUT | OUT values |
 |-|:-:|-|:-:|-|
-| List | | | a(sadad) | <ul><li>Array of monitor serials and points for both AC and BATTERY, currently used by Clight for monitor specific curves<li></ul> |
-| Set | sadad | <ul><li>Monitor serial (obtained using Clightd [GetAll](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdbacklight) method), and points for both AC and BATTERY<li></ul> | | |
+| List | | | a(sadad) | <ul><li>Array of monitor serials and points for both AC and BATTERY, currently used by Clight for monitor specific curves</li></ul> |
+| Set | sadad | <ul><li>Monitor serial (obtained using Clightd [GetAll](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdbacklight) method), and points for both AC and BATTERY</li></ul> | | |
 
 ## /org/clight/clight/Conf/Kbd
 
