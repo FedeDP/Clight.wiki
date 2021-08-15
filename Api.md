@@ -113,7 +113,7 @@ There are sub-paths for each Clight module.
 | Method | IN | IN values | OUT | OUT values |
 |-|:-:|-|:-:|-|
 | List | | | a(sadad) | <ul><li>Array of monitor serials and points for both AC and BATTERY, currently used by Clight for monitor specific curves</li></ul> |
-| Set | sadad | <ul><li>Monitor serial (obtained using Clightd [GetAll](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdbacklight) method), and points for both AC and BATTERY</li></ul> | | |
+| Set | sadad | <ul><li>Monitor serial (obtained using Clightd [GetAll](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdbacklight) method), and points for both AC and BATTERY. To Unset a curve, just pass empty arrays for its data points.</li></ul> | | |
 
 ## /org/clight/clight/Conf/Kbd
 
