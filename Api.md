@@ -106,6 +106,15 @@ There are sub-paths for each Clight module.
 | AcPoints | ad | Ambient brightness to backlight level curve points on AC | | |
 | BattPoints | ad | Ambient brightness to backlight level curve points on BATT | | |
 
+## /org/clight/clight/Conf/MonitorOverride
+
+### Bus Methods
+
+| Method | IN | IN values | OUT | OUT values |
+|-|:-:|-|:-:|-|
+| List | | | a(sadad) | <ul><li>Array of monitor serials and points for both AC and BATTERY, currently used by Clight for monitor specific curves<li></ul> |
+| Set | sadad | <ul><li>Monitor serial (obtained using Clightd [GetAll](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdbacklight) method), and points for both AC and BATTERY<li></ul> | | |
+
 ## /org/clight/clight/Conf/Kbd
 
 ### Bus Properties
