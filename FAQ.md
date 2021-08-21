@@ -1,14 +1,12 @@
 ## Table of contents
 
 1. [Common issues](https://github.com/FedeDP/Clight/wiki/FAQ#common-issues)
-    - [Clight is not doing anything](https://github.com/FedeDP/Clight/wiki/FAQ#clight-is-not-doing-anything)
     - [Where is the log file located?](https://github.com/FedeDP/Clight/wiki/FAQ#where-is-clight-log)
     - [Where is the conf file located?](https://github.com/FedeDP/Clight/wiki/FAQ#where-is-clight-conf)
     - [How to enable verbose mode?](https://github.com/FedeDP/Clight/wiki/FAQ#how-to-enable-verbose-mode)
     - [I killed my user session but Clight keeps running?](https://github.com/FedeDP/Clight/wiki/FAQ#clight-keeps-running-even-after-my-session-was-killed)
     - [Clight on wayland](https://github.com/FedeDP/Clight/wiki/FAQ#clight-on-wayland)
     - [Geoclue asks for permissions](https://github.com/FedeDP/Clight/wiki/FAQ#geoclue-asks-for-permission)
-    - [Clight is slow to start](https://github.com/FedeDP/Clight/wiki/FAQ#clight-takes-up-to-20s-to-start)
 2. [Dbus tricks](https://github.com/FedeDP/Clight/wiki/FAQ#dbus-tricks)
     - [Pausing dimmer](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
     - [Manually changing backlight](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
@@ -19,12 +17,6 @@
 ## Common Issues
 
 This is a list of the most commonly asked questions.
-
-### Clight is not doing anything!
-
-Most probably this is the first time you run Clight, and geoclue is not giving any user location; thus, Clight can't do anything but wait for geoclue.  
-Note: Clight can work without geoclue altogether, but if geoclue is installed Clight awaits for it to send a location (when no cached info is available).  
-You should either debug geoclue (maybe running `/usr/lib/geoclue-2.0/demos/where-am-i` and checking its output, or see common issues below), or set latitude and longitude in Clight conf file (or by quickly passing `--lat` and `--lon` cmdline options).
 
 ### Where is Clight log?
 
@@ -64,13 +56,6 @@ system=false
 users=
 ```  
 If issues persist, please fill a bug report.
-
-### Clight takes up to 20s to start
-
-Recent geoclue2 (2.5.1) has some weird issue and it takes an insane amount of time to start.  
-It will delay Clight autostart of circa 20s.  
-A PR was sent to geoclue2 to fix this issue, and it was shipped as part of geoclue2 version 2.5.4.  
-Sadly, a new Geoclue issue is once more slowing down Clight startup of 20s as of version 2.5.7, see here: https://gitlab.freedesktop.org/geoclue/geoclue/-/issues/141.
 
 ## DBus tricks
 
