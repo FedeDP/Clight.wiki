@@ -45,7 +45,7 @@ On **Fedora**:
 On **OpenSuse**:
 
     $ sudo zypper install --type pattern devel_basis
-    $ sudo zypper install cmake systemd-devel popt libconfig gsl
+    $ sudo zypper install cmake systemd-devel popt-devel libconfig-devel gsl-devel
 
 Then, to build clight you just need to issue a:
 
