@@ -34,13 +34,18 @@ It is also used to add support for keyboard backlight.
 ## How to build
 
 Install needed dependencies;  
-On Ubuntu:
+On **Ubuntu**:
 
     $ sudo apt install build-essential cmake libsystemd-dev libpopt-dev libconfig-dev libgsl-dev
 
-On Fedora:
+On **Fedora**:
 
     $ sudo dnf install @development-tools cmake systemd-devel popt-devel libconfig-devel gsl-devel
+
+On **OpenSuse**:
+
+    $ sudo zypper install --type pattern devel_basis
+    $ sudo zypper install cmake systemd-devel popt libconfig gsl
 
 Then, to build clight you just need to issue a:
 
