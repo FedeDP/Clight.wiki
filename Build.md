@@ -24,6 +24,7 @@
 * libpopt
 * gsl
 * libconfig
+* libmodule
 * [Clightd](https://github.com/FedeDP/Clightd) >= 5.0
 
 ### Optional runtime deps:
