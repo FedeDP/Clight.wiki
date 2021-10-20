@@ -34,6 +34,8 @@ It is also used to add support for keyboard backlight.
 
 ## How to build
 
+**Please note that libmodule must be built from source, where it is not packaged!**
+
 Install needed dependencies;  
 On **Ubuntu**:
 
