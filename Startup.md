@@ -11,6 +11,3 @@ clight
 to your startup scripts (eg: .xinitrc).
 
 Moreover, a desktop file to take a fast screen backlight recalibration, useful to be binded to a keyboard shortcut, is installed too, and it will show up in your applications menu. It offers some more secondary actions: pause and resume screen dimmer, and pause and resume automatic backlight calibration.  
-
-**Remember to enable Clightd systemd unit!**  
-`sudo systemctl enable clightd.service`
