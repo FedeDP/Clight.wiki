@@ -30,6 +30,7 @@ Finally, remember that webcam is not always on; it is used only when needed with
 * Webcam and ALS sensors support for ambient brightess capturing (see https://github.com/FedeDP/Clightd/wiki/Sensors)
 * Detects whenever a sensor is attached/detached and consequently resumes/pauses backlight module
 * External monitors support, thanks to [ddcutil](https://github.com/rockowitz/ddcutil)
+* External monitor hotplug support, again thanks to ddcutil
 * Keyboard Backlight calibration support
 * GAMMA support: it will compute sunset and sunrise and will automatically change screen temperature (just like redshift does)
 * Ambient-brightness-based GAMMA; it means that screen temperature will be updated to match ambient brightness instead of sunrise/sunset based, using same curve specified for backlight.
