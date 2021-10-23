@@ -37,6 +37,13 @@ Open Clight conf file and uncomment `verbose = true;` line.
 Check that Clightd was built with ddcutil support; moreover, check that your monitor actually supports DDC/CI:
 `sudo ddcutil detect`.  
 
+### Does Clight support monitor hotplug?
+
+Yes, since Clight 4.8.  
+Clight relies upon Clightd (>=5.5) that every 30s reloads the list of external monitors.  
+As soon as a new monitor is detected, Clight will gracefully set current backlight percentage on it as well as refresh gamma temperature.  
+For more info: https://github.com/FedeDP/Clightd/wiki/Ddcutil#monitor-hotplug.
+
 ### Clight keeps running even after my session was killed
 
 Some distro ship a systemd-logind conf (/etc/systemd/logind.conf) with flag `KillUserProcesses=no`.  
