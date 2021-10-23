@@ -5,7 +5,7 @@
     - [Where is the conf file located?](https://github.com/FedeDP/Clight/wiki/FAQ#where-is-clight-conf)
     - [How to enable verbose mode?](https://github.com/FedeDP/Clight/wiki/FAQ#how-to-enable-verbose-mode)
     - [Clight does not detect my external monitor!](https://github.com/FedeDP/Clight/wiki/FAQ#clight-does-not-detect-my-external-monitor)
-    - [Clight supports monitor hotplug]()
+    - [Does Clight support monitor hotplug?](https://github.com/FedeDP/Clight/wiki/FAQ#does-clight-support-monitor-hotplug)
     - [I killed my user session but Clight keeps running?](https://github.com/FedeDP/Clight/wiki/FAQ#clight-keeps-running-even-after-my-session-was-killed)
     - [Clight on wayland](https://github.com/FedeDP/Clight/wiki/FAQ#clight-on-wayland)
     - [Geoclue asks for permissions](https://github.com/FedeDP/Clight/wiki/FAQ#geoclue-asks-for-permission)
