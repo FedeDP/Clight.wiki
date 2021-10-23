@@ -80,7 +80,6 @@ There are sub-paths for each Clight module.
 |-|:-:|-|:-:|-|
 | NoAutoCalib | b | Whether auto calibration is disabled | | |
 | InhibitOnLidClosed | b | Whether to inhibit autocalibration when laptop lid is closed | | |
-| BacklightSyspath | s | Backlight syspath of internal laptop's monitor | | |
 | NoSmooth | b | Whether backlight transitions are smooth | | |
 | TransStep | d | Backlight step of each transition, in pct | | |
 | TransDuration | i | Backlight duration of each step's transition | | |
