@@ -4,6 +4,7 @@
     - [Where is the log file located?](https://github.com/FedeDP/Clight/wiki/FAQ#where-is-clight-log)
     - [Where is the conf file located?](https://github.com/FedeDP/Clight/wiki/FAQ#where-is-clight-conf)
     - [How to enable verbose mode?](https://github.com/FedeDP/Clight/wiki/FAQ#how-to-enable-verbose-mode)
+    - [Clight does not detect my external monitor!](https://github.com/FedeDP/Clight/wiki/FAQ#how-to-enable-verbose-mode)
     - [I killed my user session but Clight keeps running?](https://github.com/FedeDP/Clight/wiki/FAQ#clight-keeps-running-even-after-my-session-was-killed)
     - [Clight on wayland](https://github.com/FedeDP/Clight/wiki/FAQ#clight-on-wayland)
     - [Geoclue asks for permissions](https://github.com/FedeDP/Clight/wiki/FAQ#geoclue-asks-for-permission)
@@ -30,6 +31,11 @@ For more info: https://github.com/FedeDP/Clight/wiki/Config and `man clight`.
 ### How to enable verbose mode?
 
 Open Clight conf file and uncomment `verbose = true;` line.
+
+### Clight does not detect my external monitor
+
+Check that Clightd was built with ddcutil support; moreover, check that your monitor actually supports DDC/CI:
+`sudo ddcutil detect`.  
 
 ### Clight keeps running even after my session was killed
 
