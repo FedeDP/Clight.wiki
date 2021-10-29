@@ -78,6 +78,7 @@ There are sub-paths for each Clight module.
 
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
+| TimeoutsInMs | b | Whether timeouts are treated as millisecond values | | |
 | NoAutoCalib | b | Whether auto calibration is disabled | | |
 | InhibitOnLidClosed | b | Whether to inhibit autocalibration when laptop lid is closed | | |
 | NoSmooth | b | Whether backlight transitions are smooth | | |
