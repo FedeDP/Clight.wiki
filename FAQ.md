@@ -9,6 +9,7 @@
     - [I killed my user session but Clight keeps running?](https://github.com/FedeDP/Clight/wiki/FAQ#clight-keeps-running-even-after-my-session-was-killed)
     - [Clight on wayland](https://github.com/FedeDP/Clight/wiki/FAQ#clight-on-wayland)
     - [Geoclue asks for permissions](https://github.com/FedeDP/Clight/wiki/FAQ#geoclue-asks-for-permission)
+    - [Screen temperature is resetted when backlight changes]
 2. [Dbus tricks](https://github.com/FedeDP/Clight/wiki/FAQ#dbus-tricks)
     - [Pausing dimmer](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
     - [Manually changing backlight](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
@@ -70,6 +71,10 @@ system=false
 users=
 ```  
 If issues persist, please fill a bug report.
+
+### Screen temperature is resetted when backlight changes
+
+Disable colord daemon: https://github.com/FedeDP/Clight/issues/236#issuecomment-960138088
 
 ## DBus tricks
 
