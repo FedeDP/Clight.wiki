@@ -78,7 +78,6 @@ There are sub-paths for each Clight module.
 
 | Prop | OUT | OUT values | Emits-Change | Const |
 |-|:-:|-|:-:|-|
-| TimeoutsInMs | b | Whether timeouts are treated as millisecond values | | |
 | NoAutoCalib | b | Whether auto calibration is disabled | | |
 | InhibitOnLidClosed | b | Whether to inhibit autocalibration when laptop lid is closed | | |
 | NoSmooth | b | Whether backlight transitions are smooth | | |
@@ -150,6 +149,8 @@ There are sub-paths for each Clight module.
 | Sunset | s | User-fixed sunset time, as read by conf file | | |
 | Location | (dd) | User-fixed location, as read by conf file | | |
 | EventDuration | i | Duration of an event | | |
+| SunriseOffset | i | Offset for sunrise event | | |
+| SunsetOffset | i | Offset for sunset event | | |
 
 ## /org/clight/clight/Conf/Dimmer
 
