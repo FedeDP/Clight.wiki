@@ -42,7 +42,7 @@ Check that Clightd was built with ddcutil support; moreover, check that your mon
 ### Does Clight support monitor hotplug?
 
 Yes, since Clight 4.8.  
-Clight relies upon Clightd (>=5.5) that every 30s reloads the list of external monitors.  
+Clight relies upon Clightd (>=5.5) that polls 'drm' udev subsystem and on any event, it reloads the list of external monitors.  
 As soon as a new monitor is detected, Clight will gracefully set current backlight percentage on it as well as refresh gamma temperature.  
 For more info: https://github.com/FedeDP/Clightd/wiki/Ddcutil#monitor-hotplug.
 
