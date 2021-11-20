@@ -16,7 +16,8 @@
 * dbus-1 (needed to let pkg-config find SESSION_BUS_DIR variable)
 
 ### Optional build deps
-* bash-completion (needed only if you wish to have a bash completion script for clight)
+* bash-completion (needed only if you wish to have a bash completion script for Clight)
+* fish (needed only if you wish to have fish shell completion script for Clight)
 * systemd (to fetch some systemd unit related variables)
 
 ### Runtime deps:
