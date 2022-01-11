@@ -110,25 +110,12 @@ As both Clight and [Clightd](https://github.com/FedeDP/Clightd) depend upon [lib
 
 echo "Building Clight and its dependencies..."
 
-###########################################################
-# To build from latest release instead of -devel version, #
-# Comment out following lines and uncomment the next ones #
-###########################################################
-echo "* Getting Sources from git "
-git clone https://github.com/FedeDP/Clight.git
-git clone https://github.com/FedeDP/Clightd.git
-git clone https://github.com/FedeDP/libmodule.git
-git clone https://github.com/rockowitz/ddcutil.git
-
-###########################################################
-# To build from latest release, uncomment following lines #
-# If needed, update tag name                              #
-###########################################################
-# echo "* Getting Sources from latest tags "
-# git clone -b '4.0' --single-branch --depth 1 https://github.com/FedeDP/Clight.git
-# git clone -b '4.0' --single-branch --depth 1 https://github.com/FedeDP/Clightd.git
-# git clone -b '5.0.0' --single-branch --depth 1 https://github.com/FedeDP/libmodule.git
-# git clone -b 'v0.9.7' --single-branch --depth 1 https://github.com/rockowitz/ddcutil.git
+# Eventually bump the version numbers if any update is available!
+echo "* Getting Sources from latest tags "
+git clone -b '4.7' --single-branch --depth 1 https://github.com/FedeDP/Clight.git
+git clone -b '5.4' --single-branch --depth 1 https://github.com/FedeDP/Clightd.git
+git clone -b '5.0.1' --single-branch --depth 1 https://github.com/FedeDP/libmodule.git
+git clone -b 'v1.2.1' --single-branch --depth 1 https://github.com/rockowitz/ddcutil.git
 
 cd ddcutil
 echo "* Building ddcutil"
