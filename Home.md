@@ -16,3 +16,4 @@ You can see the [FAQ](https://github.com/FedeDP/Clight/wiki/FAQ) for a few commo
     * [Night mode](https://github.com/FedeDP/Clight/wiki/Custom-Modules#night-de-theme)
     * [Autoinhibit backlight](https://github.com/FedeDP/Clight/wiki/Custom-Modules#inhibit-backlight)
     * [Notifier](https://github.com/FedeDP/Clight/wiki/Custom-Modules#notifier)
+10. [Pinephone](https://github.com/FedeDP/Clight/wiki/Pinephone)
