@@ -17,3 +17,4 @@ You can see the [FAQ](https://github.com/FedeDP/Clight/wiki/FAQ) for a few commo
     * [Autoinhibit backlight](https://github.com/FedeDP/Clight/wiki/Custom-Modules#inhibit-backlight)
     * [Notifier](https://github.com/FedeDP/Clight/wiki/Custom-Modules#notifier)
 10. [Pinephone](https://github.com/FedeDP/Clight/wiki/Pinephone)
+11. [Colorimeters](https://github.com/FedeDP/Clight/wiki/Colorimeters)
