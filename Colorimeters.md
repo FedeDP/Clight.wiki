@@ -33,3 +33,5 @@ expect {
 
 Then, you can run Clight using `clight --verbose --device=/tmp/clight-custom-sensor -f1`, or setting `sensor.devname` and `sensor.captures` config values accordingly.
 
+This has been tested on a `X-rite i1display pro`; if you test it on other hardware, please ping me and i will add it here!
+Thanks!
