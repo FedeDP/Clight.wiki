@@ -10,6 +10,7 @@
     - [Clight on wayland](https://github.com/FedeDP/Clight/wiki/FAQ#clight-on-wayland)
     - [Geoclue asks for permissions](https://github.com/FedeDP/Clight/wiki/FAQ#geoclue-asks-for-permission)
     - [Screen temperature is resetted when backlight changes](https://github.com/FedeDP/Clight/wiki/FAQ#screen-temperature-is-resetted-when-backlight-changes)
+    - [Clight set 0 backlight level, but it switches off my screen!]()
 2. [Dbus tricks](https://github.com/FedeDP/Clight/wiki/FAQ#dbus-tricks)
     - [Pausing dimmer](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
     - [Manually changing backlight](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
@@ -75,6 +76,11 @@ If issues persist, please fill a bug report.
 ### Screen temperature is resetted when backlight changes
 
 Disable colord daemon: https://github.com/FedeDP/Clight/issues/236#issuecomment-960138088
+
+### Clight sets 0 backlight level, but my screen turns black!
+
+Some monitors handle the 0 backlight level as "switched off"; in these cases, you can just update
+Clight config file, changing the backlight curves starting points from `0.0` to an higher backlight level, like `0.1`.
 
 ## DBus tricks
 
