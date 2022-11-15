@@ -24,7 +24,9 @@ This is a list of the most commonly asked questions.
 
 ### Where is Clight log?
 
-Clight log is located in `$XDG_DATA_HOME/clight/clight.log`; normally it should resolve to `.local/share/clight/clight.log`.
+Since Clight 4.9, log file is located under `$XDG_RUNTIME_DIR/clight/clight.log`, that should resolve to `/run/user/$uid/clight/clight.log`.  
+It is a tmpfs path, therefore the log file will be lost after a reboot.  
+If `XDG_RUNTIME_DIR` is not set, Clight will fallback at trying old `XDG_DATA_HOME` path, ie: into `$XDG_DATA_HOME/clight/clight.log`; normally it should resolve to `.local/share/clight/clight.log`.
 
 ### Where is Clight conf?
 
