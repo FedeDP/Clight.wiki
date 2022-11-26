@@ -86,8 +86,6 @@ That's it.
 Installation - OpenSuse
 -----------------------
 
->**Please note**: OpenSuse provided package is outdated. Consider building Clight from sources instead!
-
 OpenSuse offers Clight in its repositories; to install it:  
 
 * Go to “Clight” page at: https://software.opensuse.org/package/Clight
