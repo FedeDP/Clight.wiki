@@ -11,6 +11,7 @@
     - [Geoclue asks for permissions](https://github.com/FedeDP/Clight/wiki/FAQ#geoclue-asks-for-permission)
     - [Screen temperature is resetted when backlight changes](https://github.com/FedeDP/Clight/wiki/FAQ#screen-temperature-is-resetted-when-backlight-changes)
     - [Clight sets 0 backlight level, but my screen turns black!](https://github.com/FedeDP/Clight/wiki/FAQ#clight-sets-0-backlight-level-but-my-screen-turns-black)
+    - [Uninstall Clight](https://github.com/FedeDP/Clight/wiki/FAQ#how-to-uninstall-it)
 2. [Dbus tricks](https://github.com/FedeDP/Clight/wiki/FAQ#dbus-tricks)
     - [Pausing dimmer](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
     - [Manually changing backlight](https://github.com/FedeDP/Clight/wiki/FAQ#how-do-i-pause-the-dimmer-temporarily)
