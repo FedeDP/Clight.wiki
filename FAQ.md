@@ -39,7 +39,7 @@ Open Clight conf file and uncomment `verbose = true;` line.
 
 ### Clight does not detect my external monitor
 
-Check that Clightd was built with ddcutil support; moreover, check that your monitor actually supports DDC/CI:
+Check that [Clightd](https://github.com/FedeDP/Clightd/wiki/Ddcutil] was built with ddcutil support; moreover, check that your monitor actually supports DDC/CI:
 `sudo ddcutil detect`.  
 
 ### Does Clight support monitor hotplug?
@@ -83,6 +83,11 @@ Disable colord daemon: https://github.com/FedeDP/Clight/issues/236#issuecomment-
 
 Some monitors handle the 0 backlight level as "switched off"; in these cases, you can just update
 Clight config file, changing the backlight curves starting points from `0.0` to an higher backlight level, like `0.1`.
+
+### How to uninstall it?
+
+If you manually run `sudo make install` to install Clight, you might be surprised that there is no `uninstall` target.  
+This is a CMake issue; to workaround it, you can follow: https://stackoverflow.com/questions/41471620/cmake-support-make-uninstall. 
 
 ## DBus tricks
 
