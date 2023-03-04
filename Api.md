@@ -126,6 +126,14 @@ There are sub-paths for each Clight module.
 
 ## /org/clight/clight/Conf/Gamma
 
+### Bus Methods
+
+| Method | IN | IN values | OUT | OUT values |
+|-|:-:|-|:-:|-|
+| Toggle | | | | |
+
+* `Toggle` will toggle between configured temperatures for day and night.
+
 ### Bus Properties
 
 | Prop | OUT | OUT values | Emits-Change | Const |
