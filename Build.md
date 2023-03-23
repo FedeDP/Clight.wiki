@@ -9,7 +9,7 @@
 * libpopt (popt.h)
 * gsl (gsl/gsl_multifit.h, gsl/gsl_statistics_double.h)
 * libconfig (libconfig.h)
-* [libmodule](https://github.com/FedeDP/libmodule) >= 5.0.0
+* [libmodule 5.x](https://github.com/FedeDP/libmodule) >= 5.0.0
 * gcc or clang
 * cmake >= 3.5
 * pkg-config
@@ -26,7 +26,7 @@
 * gsl
 * libconfig
 * libmodule
-* [Clightd](https://github.com/FedeDP/Clightd) >= 5.0
+* [Clightd](https://github.com/FedeDP/Clightd)
 
 ### Optional runtime deps:
 * _Geoclue2_ to automatically retrieve user location (no geoclue and no user position specified will disable GAMMA support)
@@ -34,9 +34,11 @@
 
 ## How to build
 
-**Please note that libmodule must be built from source, where it is not packaged!**
+> **NOTE:** libmodule must be built from source, where it is not packaged  
+> **NOTE:** Clight is NOT API-compatible with libmodule master. Please use latest 5.x tag!  
+> **NOTE:** you will need to install Clightd too, in order to use Clight
 
-Install needed dependencies;  
+Install needed dependencies:  
 On **Ubuntu**:
 
     $ sudo apt install build-essential cmake libsystemd-dev libpopt-dev libconfig-dev libgsl-dev libdbus-1-dev
@@ -112,10 +114,10 @@ echo "Building Clight and its dependencies..."
 
 # Eventually bump the version numbers if any update is available!
 echo "* Getting Sources from latest tags "
-git clone -b '4.7' --single-branch --depth 1 https://github.com/FedeDP/Clight.git
-git clone -b '5.4' --single-branch --depth 1 https://github.com/FedeDP/Clightd.git
+git clone -b '4.9' --single-branch --depth 1 https://github.com/FedeDP/Clight.git
+git clone -b '5.7' --single-branch --depth 1 https://github.com/FedeDP/Clightd.git
 git clone -b '5.0.1' --single-branch --depth 1 https://github.com/FedeDP/libmodule.git
-git clone -b 'v1.2.1' --single-branch --depth 1 https://github.com/rockowitz/ddcutil.git
+git clone -b 'v1.4.1' --single-branch --depth 1 https://github.com/rockowitz/ddcutil.git
 
 cd ddcutil
 echo "* Building ddcutil"
