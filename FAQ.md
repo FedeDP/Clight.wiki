@@ -31,7 +31,8 @@ If `XDG_RUNTIME_DIR` is not set, Clight will fallback at trying old `XDG_DATA_HO
 
 ### Where is Clight conf?
 
-Clight conf file is located in `/etc/default/clight.conf`.  
+Since Clight 4.10, its config is located at `/etc/clight/clight.conf` and each module config is located under `/etc/clight/modules.conf.d/` folder.  
+In older versions, Clight conf file was located in `/etc/default/clight.conf`.  
 For more info: https://github.com/FedeDP/Clight/wiki/Config and `man clight`.
 
 ### How to enable verbose mode?
