@@ -1,7 +1,10 @@
 ## Config file
-A global config file is shipped with clight. It is installed in /etc/default/clight.conf and it is full of comments.  
+A global config file is shipped with clight. Before Clight 4.10, it was installed under `/etc/default/clight.conf`.  
+Now it is installed in /etc/clight/clight.conf and it includes each module config from `/etc/clight/modules.conf.d/` folder.    
+Old config file location is still supported to retain backward compatibility, but its support will be dropped in the near future.  
+
 You can customize it or you can copy it in your $XDG_CONFIG_HOME folder (fallbacks to $HOME/.config/) and customize it there.  
-Both files are checked when clight starts, in this order: global -> user-local -> cmdline opts.  
+Both global and user configs are checked when Clight starts, in this order: old-global -> global -> user-local -> cmdline opts.  
 
 ## Custom config file
 Moreover, since Clight 3.2, you can specify your own config file from cmdline, effectively overriding settings from other conf files.  
