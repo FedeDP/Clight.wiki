@@ -1,6 +1,6 @@
 ## Config file
 A global config file is shipped with clight. Before Clight 4.10, it was installed under `/etc/default/clight.conf`.  
-Now it is installed in /etc/clight/clight.conf and it includes each module config from `/etc/clight/modules.conf.d/` folder.    
+Now it is installed in `/etc/clight/clight.conf` and it includes each module config from `/etc/clight/modules.conf.d/` folder.    
 Old config file location is still supported to retain backward compatibility, but its support will be dropped in the near future.  
 
 You can customize it or you can copy it in your $XDG_CONFIG_HOME folder (fallbacks to $HOME/.config/) and customize it there.  
