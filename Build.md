@@ -171,3 +171,12 @@ sudo make install
 
 echo "Done...Enjoy Clight!"
 ```
+
+## Uninstallation
+
+To uninstall Clight, since CMake does not offer an `uninstall` target, you can run:
+```
+xargs rm < install_manifest.txt
+```
+from within the build folder.  
+Relevant stackoverflow thread: https://stackoverflow.com/questions/41471620/cmake-support-make-uninstall. 
