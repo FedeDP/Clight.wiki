@@ -84,7 +84,13 @@ Disable colord daemon: https://github.com/FedeDP/Clight/issues/236#issuecomment-
 ### Clight sets 0 backlight level, but my screen turns black!
 
 Some monitors handle the 0 backlight level as "switched off"; in these cases, you can just update
-Clight config file, changing the backlight curves starting points from `0.0` to an higher backlight level, like `0.1`.
+Clight sensor.conf config file, changing the backlight curves starting points from `0.0` to an higher backlight level, like `0.1`, eg:
+```
+sensor:
+{
+    ac_regression_points = [ 0.1, 0.15, 0.29, 0.45, 0.61, 0.74, 0.81, 0.88, 0.93, 0.97, 1.0 ];
+    batt_regression_points = [ 0.1, 0.15, 0.23, 0.36, 0.52, 0.59, 0.65, 0.71, 0.75, 0.78, 0.80 ];
+```
 
 ### How to uninstall it?
 
